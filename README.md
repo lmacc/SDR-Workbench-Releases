@@ -58,10 +58,11 @@ Also new in 1.2.0:
   screen, and a click opens its whole front panel in a window of its own.
   See [SPE Expert amplifiers](#spe-expert-amplifiers) below.
 
-**Please install 1.2.1 by hand** if you have 1.1.0 or 1.2.0. Their update
-window downloads a new version but never starts its installer. 1.2.1 fixes
-that, along with fixes for the FLEX-5000A and the ELAD FDM-DUO, and from
-1.2.1 on SDR Workbench updates itself.
+**1.2.2** brings fixes for the ELAD FDM-DUO's bandscope, the remote
+receivers and Pure Signal. If you have 1.2.1, SDR Workbench offers it to
+you itself. **If you have 1.1.0 or 1.2.0, please install it by hand.**
+Their update window downloads a new version but never starts its
+installer. From 1.2.1 on, SDR Workbench updates itself.
 
 ## The EQ RACK
 
@@ -96,9 +97,10 @@ transmitting.*
   Discovery, the SDRplay RSP family, and the RX888 MkII (Windows only).
 - **The simulator,** so you can learn the panel before you connect anything.
 
-The FLEX-6000 and 8000 series, the ELAD FDM-DUO and FDM-DUOr, and the
-EU1SW Brick 2 follow their makers' published information but have not yet
-been tried on a real radio, and neither has the ELAD TMate2.
+The FLEX-6000 and 8000 series, the ELAD FDM-DUOr and the EU1SW Brick 2
+follow their makers' published information but have not yet been tried on
+a real radio, and neither has the ELAD TMate2. The FDM-DUO is now in use on
+a user's radio, and 1.2.2 has the fixes that came from it.
 
 ## The same panel on every radio
 
@@ -164,7 +166,7 @@ From the [latest release](https://github.com/lmacc/SDR-Workbench-Releases/releas
 
 From 1.2.1 on, SDR Workbench offers each new version itself and installs
 it for you, so you only download it here the first time. If you have
-1.1.0 or 1.2.0, download 1.2.1 here once.
+1.1.0 or 1.2.0, download the latest here once.
 
 ## Before you start
 

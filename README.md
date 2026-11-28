@@ -58,7 +58,10 @@ Also new in 1.2.0:
   screen, and a click opens its whole front panel in a window of its own.
   See [SPE Expert amplifiers](#spe-expert-amplifiers) below.
 
-With 1.1.0 installed, SDR Workbench offers you 1.2.0 itself.
+**Please install 1.2.1 by hand** if you have 1.1.0 or 1.2.0. Their update
+window downloads a new version but never starts its installer. 1.2.1 fixes
+that, along with fixes for the FLEX-5000A and the ELAD FDM-DUO, and from
+1.2.1 on SDR Workbench updates itself.
 
 ## The EQ RACK
 
@@ -159,8 +162,9 @@ From the [latest release](https://github.com/lmacc/SDR-Workbench-Releases/releas
 > **More info**, then **Run anyway**. On a Mac, the README in the disk image
 > says how to open it the first time.
 
-From 1.1.0 on, SDR Workbench offers each new version itself, so you only
-download it here the first time.
+From 1.2.1 on, SDR Workbench offers each new version itself and installs
+it for you, so you only download it here the first time. If you have
+1.1.0 or 1.2.0, download 1.2.1 here once.
 
 ## Before you start
 

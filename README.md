@@ -58,9 +58,12 @@ Also new in 1.2.0:
   screen, and a click opens its whole front panel in a window of its own.
   See [SPE Expert amplifiers](#spe-expert-amplifiers) below.
 
-**1.2.2** brings fixes for the ELAD FDM-DUO's bandscope, the remote
-receivers and Pure Signal. If you have 1.2.1, SDR Workbench offers it to
-you itself. **If you have 1.1.0 or 1.2.0, please install it by hand.**
+**1.2.3** works the FLEX-5000A's ATU from the panel, with ATU, BYP and
+FULL keys. TUNE in CW now puts its carrier on the dial, zero beat, on the
+ANAN, Hermes Lite 2 and FLEX-5000A. Power calibration now measures up to
+your Most, so full PWR gives what your wattmeter read. Calibrate each band
+again to get this. If you have 1.2.1 or 1.2.2, SDR Workbench offers 1.2.3
+to you itself. **If you have 1.1.0 or 1.2.0, please install it by hand.**
 Their update window downloads a new version but never starts its
 installer. From 1.2.1 on, SDR Workbench updates itself.
 
@@ -213,10 +216,12 @@ and a wattmeter; never do it into an antenna.
 1. With the radio running, open **Settings**, then **Transmitting**, then
    **PA gain**, and press **CALIBRATE**.
 2. Pick the band, set **Most** to the highest power you are happy with, and
-   light **DUMMY LOAD**. Nothing transmits until you do.
+   light **DUMMY LOAD**. Nothing transmits until you do. Set Most to your
+   radio's full power, 100 W on a G2, and full PWR gives exactly that.
 3. Press **KEY**. A steady carrier goes out for four seconds. Read your
    wattmeter, type the reading in and press **ADD**.
-4. Repeat for the next step. After about four carriers the band is done.
+4. Repeat for the next step. The last steps aim at Most itself, and the
+   band is done when your wattmeter shows it, after five or six carriers.
    Press **SAVE**, and the PWR and TUNE sliders use the new figures at once.
 
 The first carrier is always low, and no step that would go over your Most

@@ -37,8 +37,7 @@ nothing to sign in to.
 radio's DAX audio stops, shows its spectrum in full detail, and sends
 squelch and ANF only in the modes that have them. The EQ RACK's windows ask
 far less of the computer, and plugins keep their timing on slower
-computers. A QSL service download that fails no longer puts your login in
-the log.
+computers.
 
 **1.2.4** adds the Expert Electronics SunSDR2 DX and PRO over your
 network, with their EXT CTRL socket and 2 m on the DX, and the Icom

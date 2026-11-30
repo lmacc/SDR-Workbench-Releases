@@ -58,12 +58,13 @@ Also new in 1.2.0:
   screen, and a click opens its whole front panel in a window of its own.
   See [SPE Expert amplifiers](#spe-expert-amplifiers) below.
 
-**1.2.3** works the FLEX-5000A's ATU from the panel, with ATU, BYP and
-FULL keys. TUNE in CW now puts its carrier on the dial, zero beat, on the
-ANAN, Hermes Lite 2 and FLEX-5000A. Power calibration now measures up to
-your Most, so full PWR gives what your wattmeter read. Calibrate each band
-again to get this. If you have 1.2.1 or 1.2.2, SDR Workbench offers 1.2.3
-to you itself. **If you have 1.1.0 or 1.2.0, please install it by hand.**
+**1.2.4** adds the Expert Electronics SunSDR2 DX and PRO over your
+network, with their EXT CTRL socket and 2 m on the DX, and the Icom
+IC-7300, IC-7300MK2, IC-7610 and IC-7760 over USB, the last three over your
+network too, with the radio's own scope as the panadapter. Transmit audio
+no longer pauses or breaks up while the EQ RACK or its units' windows are
+open. If you have 1.2.1 or later, SDR Workbench offers 1.2.4 to you itself.
+**If you have 1.1.0 or 1.2.0, please install it by hand.**
 Their update window downloads a new version but never starts its
 installer. From 1.2.1 on, SDR Workbench updates itself.
 
@@ -96,6 +97,10 @@ transmitting.*
 - **Kenwood:** the TS-890S and TS-990S, over USB or over your network.
 - **ELAD:** the FDM-DUO, with its bandscope, and the receive-only
   FDM-DUOr, over USB.
+- **Expert Electronics:** the SunSDR2 DX and SunSDR2 PRO over your network,
+  both receivers as IQ.
+- **Icom:** the IC-7300, IC-7300MK2, IC-7610 and IC-7760 over USB, and the
+  IC-7300MK2, IC-7610 and IC-7760 over your network, with their own scope.
 - **USB receivers:** RTL-SDR dongles, the Airspy R2, Mini, HF+ and HF+
   Discovery, the SDRplay RSP family, and the RX888 MkII (Windows only).
 - **The simulator,** so you can learn the panel before you connect anything.

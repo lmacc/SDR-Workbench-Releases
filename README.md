@@ -31,42 +31,31 @@ any group of controls with Ctrl+E.
 Everything runs on your own computer. There is no account to make and
 nothing to sign in to.
 
-## New in 1.2.0: the ELAD FDM-DUO and TMate2
+## What's new
 
-SDR Workbench now works the **ELAD FDM-DUO**, and the receive-only
-**FDM-DUOr**, over USB. The panel works the radio's frequency and mode,
-its receive filters, AGC, NB, NR, auto notch, the attenuator, RIT, SPLIT
-and its power, from 0.3 W to 5 W. Its sound comes through the radio's own
-USB audio, which SDR Workbench finds by itself, and the bandscope comes
-from the radio's receiver USB socket, 192 kHz wide around your frequency.
-For PC audio and TUNE, SDR Workbench sets the radio's TX IN to USB just
-before it transmits, and gives the radio its own setting back after.
-
-The **ELAD TMate2** works with any radio. Open **Settings**,
-**Connections**, **TMate2**, press **ON** and plug it in. The big knob
-tunes, E1 and E2 set the volume and the filter width, and the F keys mute,
-change the band and the mode, and work SPLIT. You can give every knob and
-key another job. Its display shows your frequency, the mode, the VFO and
-the S meter, and your power while you transmit.
-
-Also new in 1.2.0:
-
-- **TUNE** sends a steady 1 kHz tone at the TUNE power on every radio that
-  transmits, with nothing to set up. The FLEX-6000 and 8000 send their own
-  tune carrier.
-- **SPE Expert amplifiers:** the AMP group shows the amplifier's own
-  screen, and a click opens its whole front panel in a window of its own.
-  See [SPE Expert amplifiers](#spe-expert-amplifiers) below.
+**1.2.5** keeps a FLEX 6000 or 8000's receive audio going when the
+radio's DAX audio stops, shows its spectrum in full detail, and sends
+squelch and ANF only in the modes that have them. The EQ RACK's windows ask
+far less of the computer, and plugins keep their timing on slower
+computers. A QSL service download that fails no longer puts your login in
+the log.
 
 **1.2.4** adds the Expert Electronics SunSDR2 DX and PRO over your
 network, with their EXT CTRL socket and 2 m on the DX, and the Icom
 IC-7300, IC-7300MK2, IC-7610 and IC-7760 over USB, the last three over your
 network too, with the radio's own scope as the panadapter. Transmit audio
 no longer pauses or breaks up while the EQ RACK or its units' windows are
-open. If you have 1.2.1 or later, SDR Workbench offers 1.2.4 to you itself.
-**If you have 1.1.0 or 1.2.0, please install it by hand.**
-Their update window downloads a new version but never starts its
-installer. From 1.2.1 on, SDR Workbench updates itself.
+open.
+
+**1.2.3** works the FLEX-5000A's ATU from the panel, with ATU, BYP and
+FULL keys. TUNE in CW now puts its carrier on the dial, zero beat, on the
+ANAN, Hermes Lite 2 and FLEX-5000A. Power calibration now measures up to
+your Most, so full PWR gives what your wattmeter read. Calibrate each band
+again to get this.
+
+From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
+you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
+window downloads a new version but never starts its installer.
 
 ## The EQ RACK
 
@@ -105,10 +94,15 @@ transmitting.*
   Discovery, the SDRplay RSP family, and the RX888 MkII (Windows only).
 - **The simulator,** so you can learn the panel before you connect anything.
 
-The FLEX-6000 and 8000 series, the ELAD FDM-DUOr and the EU1SW Brick 2
-follow their makers' published information but have not yet been tried on
-a real radio, and neither has the ELAD TMate2. The FDM-DUO is now in use on
-a user's radio, and 1.2.2 has the fixes that came from it.
+The **ELAD TMate2** works with any of them. Open **Settings**,
+**Connections**, **TMate2**, press **ON** and plug it in. The big knob
+tunes, E1 and E2 set the volume and the filter width, and the F keys mute,
+change the band and the mode, and work SPLIT.
+
+The ELAD FDM-DUOr and the EU1SW Brick 2 follow their makers' published
+information but have not yet been tried on a real radio, and neither has
+the ELAD TMate2. The FDM-DUO is now in use on a user's radio, and 1.2.2 has
+the fixes that came from it.
 
 ## The same panel on every radio
 

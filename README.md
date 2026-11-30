@@ -33,9 +33,18 @@ nothing to sign in to.
 
 ## What's new
 
+**1.2.6** makes the ANAN-7000DLE and ANAN-8000DLE models of their own,
+the 8000DLE reading to its full 200 W, with PureSignal from the radio's
+own coupler on both. On the ELAD FDM-DUO, S.MODE can hold the bandscope
+still while your frequency moves across it, and holding NB or NR sets the
+radio's own level, 1 to 10. The bandscope's cursor line is clearer, with a
+colour of your own. Fixes for the FLEX 6000 and 8000's spectrum, the
+TS-990S's power meter, the FLEX-5000A's carrier and frequency calibration,
+and the power after TUNE.
+
 **1.2.5** keeps a FLEX 6000 or 8000's receive audio going when the
-radio's DAX audio stops, shows its spectrum in full detail, and sends
-squelch and ANF only in the modes that have them. The EQ RACK's windows ask
+radio's DAX audio stops, and sends squelch and ANF only in the modes that
+have them. The EQ RACK's windows ask
 far less of the computer, and plugins keep their timing on slower
 computers.
 
@@ -45,12 +54,6 @@ IC-7300, IC-7300MK2, IC-7610 and IC-7760 over USB, the last three over your
 network too, with the radio's own scope as the panadapter. Transmit audio
 no longer pauses or breaks up while the EQ RACK or its units' windows are
 open.
-
-**1.2.3** works the FLEX-5000A's ATU from the panel, with ATU, BYP and
-FULL keys. TUNE in CW now puts its carrier on the dial, zero beat, on the
-ANAN, Hermes Lite 2 and FLEX-5000A. Power calibration now measures up to
-your Most, so full PWR gives what your wattmeter read. Calibrate each band
-again to get this.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -77,11 +80,12 @@ transmitting.*
 
 ## The radios it works with
 
-- **Apache Labs:** the ANAN G2, Orion MkII and Angelia, and the ANAN 10,
+- **Apache Labs:** the ANAN G2, 7000DLE, 8000DLE and Angelia, and the ANAN 10,
   100, 100D and 200D, with PureSignal.
 - **Hermes Lite 2** and the openHPSDR Metis boards.
-- **FlexRadio:** the FLEX-5000A and 5000C on FireWire (Windows only), and
-  the FLEX-6000 and 8000 series over your network.
+- **FlexRadio:** the FLEX-5000A and 5000C on FireWire (Windows only), with
+  the 5000A's ATU from the panel, and the FLEX-6000 and 8000 series over
+  your network.
 - **Kenwood:** the TS-890S and TS-990S, over USB or over your network.
 - **ELAD:** the FDM-DUO, with its bandscope, and the receive-only
   FDM-DUOr, over USB.
@@ -200,7 +204,8 @@ figures. The guide's chapter 26 explains each one step by step.
 - **Kenwood TS-890S and TS-990S, FLEX-6000 and 8000:** the radio calibrates
   itself. There is nothing to do.
 - **FLEX-5000A:** SDR Workbench reads the radio's own calibration from its
-  memory every time it starts. There is nothing to do.
+  memory every time it starts. Only its frequency is kept outside the
+  radio, so set it once with CALIBRATE ON CARRIER.
 - **ANAN G2:** starts from power and frequency figures measured on a real
   G2, so it is close straight away. Measure your own to make it exact.
 - **Other ANANs:** start with a cautious power curve, so the PWR slider gives

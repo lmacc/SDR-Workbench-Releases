@@ -33,6 +33,16 @@ nothing to sign in to.
 
 ## What's new
 
+**1.2.9** lets you make the bandscope and waterfall your own: fourteen
+waterfall palettes and palettes of your own, made by dragging colour steps
+along a strip, the waterfall's contrast, the fill under the trace as a
+gradient from each signal, one colour, or each signal in its colour on the
+waterfall, a glow round the trace and a background gradient. Keep it all as
+a look under a name, and share looks as files. On the ANAN, Hermes Lite 2,
+FLEX-5000A and SunSDR2 the receiver comes back as soon as you stop
+transmitting, with no click. The rotator can turn your beam through
+PstRotator, and a recording made with AF turned down is no longer silent.
+
 **1.2.8** makes a FLEX 6000 or 8000 follow the bandscope as you drag
 it and change band, connect again by itself if the network drops, and
 transmit and receive as it should: its own mic level, speech processor,
@@ -45,15 +55,6 @@ now reads where the filter really is, the low cut in SSB, and follows
 whatever moves it, a Kenwood's own LO and HI included. On the ANAN,
 Hermes Lite 2, FLEX-5000A and SunSDR2, TUNE's carrier sits on the dial
 in every mode.
-
-**1.2.6** makes the ANAN-7000DLE and ANAN-8000DLE models of their own,
-the 8000DLE reading to its full 200 W, with PureSignal from the radio's
-own coupler on both. On the ELAD FDM-DUO, S.MODE can hold the bandscope
-still while your frequency moves across it, and holding NB or NR sets the
-radio's own level, 1 to 10. The bandscope's cursor line is clearer, with a
-colour of your own. Fixes for the FLEX 6000 and 8000's spectrum, the
-TS-990S's power meter, the FLEX-5000A's carrier and frequency calibration,
-and the power after TUNE.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update

@@ -33,6 +33,13 @@ nothing to sign in to.
 
 ## What's new
 
+**1.2.7** lets you set each BANDWIDTH preset's own edges: hold its key,
+set the low and high edges on a graph, and DEFAULT puts it back. SHIFT
+now reads where the filter really is, the low cut in SSB, and follows
+whatever moves it, a Kenwood's own LO and HI included. On the ANAN,
+Hermes Lite 2, FLEX-5000A and SunSDR2, TUNE's carrier sits on the dial
+in every mode.
+
 **1.2.6** makes the ANAN-7000DLE and ANAN-8000DLE models of their own,
 the 8000DLE reading to its full 200 W, with PureSignal from the radio's
 own coupler on both. On the ELAD FDM-DUO, S.MODE can hold the bandscope
@@ -47,13 +54,6 @@ radio's DAX audio stops, and sends squelch and ANF only in the modes that
 have them. The EQ RACK's windows ask
 far less of the computer, and plugins keep their timing on slower
 computers.
-
-**1.2.4** adds the Expert Electronics SunSDR2 DX and PRO over your
-network, with their EXT CTRL socket and 2 m on the DX, and the Icom
-IC-7300, IC-7300MK2, IC-7610 and IC-7760 over USB, the last three over your
-network too, with the radio's own scope as the panadapter. Transmit audio
-no longer pauses or breaks up while the EQ RACK or its units' windows are
-open.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update

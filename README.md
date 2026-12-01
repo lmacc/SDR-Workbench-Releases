@@ -33,6 +33,12 @@ nothing to sign in to.
 
 ## What's new
 
+**1.2.8** makes a FLEX 6000 or 8000 follow the bandscope as you drag
+it and change band, connect again by itself if the network drops, and
+transmit and receive as it should: its own mic level, speech processor,
+squelch in dBm, transmit antenna and SPLIT on VFO B among them. Each
+receiver's own window gains a Zoom for its bandscope.
+
 **1.2.7** lets you set each BANDWIDTH preset's own edges: hold its key,
 set the low and high edges on a graph, and DEFAULT puts it back. SHIFT
 now reads where the filter really is, the low cut in SSB, and follows
@@ -48,12 +54,6 @@ radio's own level, 1 to 10. The bandscope's cursor line is clearer, with a
 colour of your own. Fixes for the FLEX 6000 and 8000's spectrum, the
 TS-990S's power meter, the FLEX-5000A's carrier and frequency calibration,
 and the power after TUNE.
-
-**1.2.5** keeps a FLEX 6000 or 8000's receive audio going when the
-radio's DAX audio stops, and sends squelch and ANF only in the modes that
-have them. The EQ RACK's windows ask
-far less of the computer, and plugins keep their timing on slower
-computers.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update

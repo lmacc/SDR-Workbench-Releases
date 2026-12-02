@@ -33,6 +33,15 @@ nothing to sign in to.
 
 ## What's new
 
+**1.3.0** brings a new receive AGC, ANF and noise reduction to every SDR.
+A strong voice stays clean, the receiver is back at once after a crash of
+static, ANF takes a carrier far further down, and NR2, NR3 and NR4 clear
+more noise from speech, with their settings under NR. A FLEX 6000 or 8000
+now plays its audio in every mode, straight from the radio, and SDR
+Workbench warns you if your speakers or microphone are set to a DAX
+device. The Rotator window can put the world behind its compass, centred
+on your locator.
+
 **1.2.9** lets you make the bandscope and waterfall your own: fourteen
 waterfall palettes and palettes of your own, made by dragging colour steps
 along a strip, the waterfall's contrast, the fill under the trace as a
@@ -48,13 +57,6 @@ it and change band, connect again by itself if the network drops, and
 transmit and receive as it should: its own mic level, speech processor,
 squelch in dBm, transmit antenna and SPLIT on VFO B among them. Each
 receiver's own window gains a Zoom for its bandscope.
-
-**1.2.7** lets you set each BANDWIDTH preset's own edges: hold its key,
-set the low and high edges on a graph, and DEFAULT puts it back. SHIFT
-now reads where the filter really is, the low cut in SSB, and follows
-whatever moves it, a Kenwood's own LO and HI included. On the ANAN,
-Hermes Lite 2, FLEX-5000A and SunSDR2, TUNE's carrier sits on the dial
-in every mode.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -148,7 +150,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: power calibration for your own radio, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: BANDWIDTH presets you set yourself, power calibration for your own radio, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.

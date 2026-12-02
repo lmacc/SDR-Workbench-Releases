@@ -33,6 +33,10 @@ nothing to sign in to.
 
 ## What's new
 
+**1.3.1** gives each receiver its own noise reduction. RX1 to RX4 each keep
+their own NR2, NR3, NR4 and ANF settings, and DEFAULT beside each puts that
+one back where it started. SHIFT now stays where you left it on each band.
+
 **1.3.0** brings a new receive AGC, ANF and noise reduction to every SDR.
 A strong voice stays clean, the receiver is back at once after a crash of
 static, ANF takes a carrier far further down, and NR2, NR3 and NR4 clear
@@ -51,12 +55,6 @@ a look under a name, and share looks as files. On the ANAN, Hermes Lite 2,
 FLEX-5000A and SunSDR2 the receiver comes back as soon as you stop
 transmitting, with no click. The rotator can turn your beam through
 PstRotator, and a recording made with AF turned down is no longer silent.
-
-**1.2.8** makes a FLEX 6000 or 8000 follow the bandscope as you drag
-it and change band, connect again by itself if the network drops, and
-transmit and receive as it should: its own mic level, speech processor,
-squelch in dBm, transmit antenna and SPLIT on VFO B among them. Each
-receiver's own window gains a Zoom for its bandscope.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -150,7 +148,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: BANDWIDTH presets you set yourself, power calibration for your own radio, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: BANDWIDTH presets you set yourself, a Zoom in each receiver's own window, power calibration for your own radio, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.

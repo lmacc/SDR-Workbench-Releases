@@ -33,6 +33,13 @@ nothing to sign in to.
 
 ## What's new
 
+**1.3.3** brings a voice keyer, a window of eight messages you send often,
+each a WAV file or a recording of your own voice, with its own gain on the
+air and a repeat that stops when you transmit yourself. PLAY LIVE has a gain
+of its own, whatever the MIC knob. An Icom on your network stays connected
+and can be reached by name from away, the FDM-DUO's analyser shows your
+transmit audio, and the SunSDR2's inputs read MIC1 and MIC2.
+
 **1.3.2** brings the ANAN-100D and 200D on Protocol 2, each with two
 receivers and PureSignal from its own coupler. With TX VAR lit, the
 transmit filter shows along the foot of the bandscope and you drag its
@@ -45,15 +52,6 @@ go, and EQ RACK and VST HOST profiles keep their input.
 **1.3.1** gives each receiver its own noise reduction. RX1 to RX4 each keep
 their own NR2, NR3, NR4 and ANF settings, and DEFAULT beside each puts that
 one back where it started. SHIFT now stays where you left it on each band.
-
-**1.3.0** brings a new receive AGC, ANF and noise reduction to every SDR.
-A strong voice stays clean, the receiver is back at once after a crash of
-static, ANF takes a carrier far further down, and NR2, NR3 and NR4 clear
-more noise from speech, with their settings under NR. A FLEX 6000 or 8000
-now plays its audio in every mode, straight from the radio, and SDR
-Workbench warns you if your speakers or microphone are set to a DAX
-device. The Rotator window can put the world behind its compass, centred
-on your locator.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -147,7 +145,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, a Zoom in each receiver's own window, power calibration for your own radio, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, a Zoom in each receiver's own window, power calibration for your own radio, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.

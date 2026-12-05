@@ -33,6 +33,15 @@ nothing to sign in to.
 
 ## What's new
 
+**1.3.4** brings a big clock at the right of the top row, in UTC, your local
+time or both, at the size and colour you like. Each receiver's frequency on
+the bandscope carries an S meter, and a click shows its average, its peaks
+or the band's noise in dBm. The bandscope's scales take the text size you
+choose, and a TelePost LP-100A wattmeter shows its power, SWR and impedance
+on the panel. A column taller than the window shows an arrow where it is
+cut, and the FDM-DUO's analyser shows your transmit audio when you key with
+the radio's own PTT too.
+
 **1.3.3** brings a voice keyer, a window of eight messages you send often,
 each a WAV file or a recording of your own voice, with its own gain on the
 air and a repeat that stops when you transmit yourself. PLAY LIVE has a gain
@@ -48,10 +57,6 @@ A FLEX 6000 or 8000 has a page of its own settings, with the 10 MHz
 reference, GPS and its timings, and on a FLEX 8000 the PURE SIGNAL key
 switches APD. The Message Centre logs what keyed your radio and what let it
 go, and EQ RACK and VST HOST profiles keep their input.
-
-**1.3.1** gives each receiver its own noise reduction. RX1 to RX4 each keep
-their own NR2, NR3, NR4 and ANF settings, and DEFAULT beside each puts that
-one back where it started. SHIFT now stays where you left it on each band.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -145,7 +150,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, a Zoom in each receiver's own window, power calibration for your own radio, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, a Zoom in each receiver's own window, power calibration for your own radio, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.
@@ -188,7 +193,10 @@ it for you, so you only download it here the first time. If you have
 - **An ELAD FDM-DUO:** connect its CAT USB socket for control and its
   receiver USB socket for the bandscope. Install the radio's USB driver
   from ELAD's FDM-SW2, and close FDM-SW2 while SDR Workbench runs. On a
-  Mac, install libusb with Homebrew: `brew install libusb`.
+  Mac, install libusb with Homebrew: `brew install libusb`. The FDM-DUO
+  gives a computer none of its own microphone's audio, so the Audio
+  Analyser shows your transmit audio when it comes from this computer, with
+  PC lit, and not when you talk into the radio's microphone.
 
 The user guide is inside the application, under **HELP**, then
 **User guide**. It covers every control and how to set everything up, with

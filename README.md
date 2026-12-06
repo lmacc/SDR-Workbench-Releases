@@ -33,6 +33,12 @@ nothing to sign in to.
 
 ## What's new
 
+**1.3.6** gives a FLEX-5000A without its RX2 board a second receiver inside
+RX1's span, with its own mode, filter, volume and AGC. Power calibration
+never keys a step that could go over your MAX POWER, and takes readings
+typed with a point or a comma. Before you calibrate, the ANANs now give
+close to what PWR says, and a width key on RX1 turns TX VAR off.
+
 **1.3.5** brings diversity to the FLEX-5000A with its RX2 board: RX2 joins
 RX1 on a second antenna, to null a noise both antennas hear or to lift a
 weak signal. The Diversity window is new for every radio with diversity,
@@ -48,13 +54,6 @@ choose, and a TelePost LP-100A wattmeter shows its power, SWR and impedance
 on the panel. A column taller than the window shows an arrow where it is
 cut, and the FDM-DUO's analyser shows your transmit audio when you key with
 the radio's own PTT too.
-
-**1.3.3** brings a voice keyer, a window of eight messages you send often,
-each a WAV file or a recording of your own voice, with its own gain on the
-air and a repeat that stops when you transmit yourself. PLAY LIVE has a gain
-of its own, whatever the MIC knob. An Icom on your network stays connected
-and can be reached by name from away, the FDM-DUO's analyser shows your
-transmit audio, and the SunSDR2's inputs read MIC1 and MIC2.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -86,9 +85,10 @@ transmitting.*
   diversity on those with two ADCs.
 - **Hermes Lite 2** and the openHPSDR Metis boards.
 - **FlexRadio:** the FLEX-5000A and 5000C on FireWire (Windows only), with
-  the 5000A's ATU from the panel and diversity with its RX2 board, and the
-  FLEX-6000 and 8000 series over your network, with the radio's own
-  settings and the FLEX-8000's APD.
+  the 5000A's ATU from the panel, diversity with its RX2 board and a
+  second receiver in RX1's span without it, and the FLEX-6000 and 8000
+  series over your network, with the radio's own settings and the
+  FLEX-8000's APD.
 - **Kenwood:** the TS-890S and TS-990S, over USB or over your network.
 - **ELAD:** the FDM-DUO, with its bandscope, and the receive-only
   FDM-DUOr, over USB.
@@ -150,7 +150,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a voice keyer, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.

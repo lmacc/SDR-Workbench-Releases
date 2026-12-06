@@ -33,6 +33,15 @@ nothing to sign in to.
 
 ## What's new
 
+**1.3.7** brings EXTENDED TX, in Settings, for transmitting outside the
+amateur bands where your licence allows it: ANANs and the Hermes Lite 2
+anywhere they tune, and FLEX radios where FlexRadio has opened them. A
+FLEX-5000A with its RX2 board gets RX3 inside RX1's span, and any 5000A can
+null its transmit carrier again, band by band, without keying. The VST
+HOST exports a chain to a file with every plugin's settings and imports it
+on another computer, and on the SDRs receive audio comes back after every
+over.
+
 **1.3.6** gives a FLEX-5000A without its RX2 board a second receiver inside
 RX1's span, with its own mode, filter, volume and AGC. Power calibration
 never keys a step that could go over your MAX POWER, and takes readings
@@ -45,15 +54,6 @@ weak signal. The Diversity window is new for every radio with diversity,
 with a scope of the second antenna's gain and phase, RX1's level marked at
 its lowest so a null shows as a dip, and settings kept for each radio. The
 ANAN-10 and ANAN-100 work on Protocol 2 firmware too.
-
-**1.3.4** brings a big clock at the right of the top row, in UTC, your local
-time or both, at the size and colour you like. Each receiver's frequency on
-the bandscope carries an S meter, and a click shows its average, its peaks
-or the band's noise in dBm. The bandscope's scales take the text size you
-choose, and a TelePost LP-100A wattmeter shows its power, SWR and impedance
-on the panel. A column taller than the window shows an arrow where it is
-cut, and the FDM-DUO's analyser shows your transmit audio when you key with
-the radio's own PTT too.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -85,8 +85,9 @@ transmitting.*
   diversity on those with two ADCs.
 - **Hermes Lite 2** and the openHPSDR Metis boards.
 - **FlexRadio:** the FLEX-5000A and 5000C on FireWire (Windows only), with
-  the 5000A's ATU from the panel, diversity with its RX2 board and a
-  second receiver in RX1's span without it, and the FLEX-6000 and 8000
+  the 5000A's ATU from the panel, its transmit carrier null, diversity and
+  RX3 with its RX2 board and a second receiver in RX1's span without it,
+  and the FLEX-6000 and 8000
   series over your network, with the radio's own settings and the
   FLEX-8000's APD.
 - **Kenwood:** the TS-890S and TS-990S, over USB or over your network.
@@ -150,7 +151,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a voice keyer, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A wattmeter on the panel, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.
@@ -211,7 +212,8 @@ figures. The guide's chapter 26 explains each one step by step.
   itself. There is nothing to do.
 - **FLEX-5000A:** SDR Workbench reads the radio's own calibration from its
   memory every time it starts. Only its frequency is kept outside the
-  radio, so set it once with CALIBRATE ON CARRIER.
+  radio, so set it once with CALIBRATE ON CARRIER. Its transmit carrier
+  null can be done again in Settings, Radio, Calibration.
 - **ANAN G2:** starts from power and frequency figures measured on a real
   G2, so it is close straight away. Measure your own to make it exact.
 - **Other ANANs:** start with a cautious power curve, so the PWR slider gives

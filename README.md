@@ -33,6 +33,13 @@ nothing to sign in to.
 
 ## What's new
 
+**1.3.5** brings diversity to the FLEX-5000A with its RX2 board: RX2 joins
+RX1 on a second antenna, to null a noise both antennas hear or to lift a
+weak signal. The Diversity window is new for every radio with diversity,
+with a scope of the second antenna's gain and phase, RX1's level marked at
+its lowest so a null shows as a dip, and settings kept for each radio. The
+ANAN-10 and ANAN-100 work on Protocol 2 firmware too.
+
 **1.3.4** brings a big clock at the right of the top row, in UTC, your local
 time or both, at the size and colour you like. Each receiver's frequency on
 the bandscope carries an S meter, and a click shows its average, its peaks
@@ -48,15 +55,6 @@ air and a repeat that stops when you transmit yourself. PLAY LIVE has a gain
 of its own, whatever the MIC knob. An Icom on your network stays connected
 and can be reached by name from away, the FDM-DUO's analyser shows your
 transmit audio, and the SunSDR2's inputs read MIC1 and MIC2.
-
-**1.3.2** brings the ANAN-100D and 200D on Protocol 2, each with two
-receivers and PureSignal from its own coupler. With TX VAR lit, the
-transmit filter shows along the foot of the bandscope and you drag its
-ends, on the air if you like, and dragging the receive filter sets RX VAR.
-A FLEX 6000 or 8000 has a page of its own settings, with the 10 MHz
-reference, GPS and its timings, and on a FLEX 8000 the PURE SIGNAL key
-switches APD. The Message Centre logs what keyed your radio and what let it
-go, and EQ RACK and VST HOST profiles keep their input.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -83,12 +81,14 @@ transmitting.*
 
 ## The radios it works with
 
-- **Apache Labs:** the ANAN G2, 7000DLE and 8000DLE, the ANAN 100D and 200D
-  on Protocol 2 or Protocol 1, and the ANAN 10 and 100, with PureSignal.
+- **Apache Labs:** the ANAN G2, 7000DLE and 8000DLE, and the ANAN 100D,
+  200D, 10 and 100 on Protocol 2 or Protocol 1, with PureSignal, and
+  diversity on those with two ADCs.
 - **Hermes Lite 2** and the openHPSDR Metis boards.
 - **FlexRadio:** the FLEX-5000A and 5000C on FireWire (Windows only), with
-  the 5000A's ATU from the panel, and the FLEX-6000 and 8000 series over
-  your network, with the radio's own settings and the FLEX-8000's APD.
+  the 5000A's ATU from the panel and diversity with its RX2 board, and the
+  FLEX-6000 and 8000 series over your network, with the radio's own
+  settings and the FLEX-8000's APD.
 - **Kenwood:** the TS-890S and TS-990S, over USB or over your network.
 - **ELAD:** the FDM-DUO, with its bandscope, and the receive-only
   FDM-DUOr, over USB.
@@ -150,7 +150,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, a Zoom in each receiver's own window, power calibration for your own radio, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.

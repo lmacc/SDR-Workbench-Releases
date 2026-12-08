@@ -4,11 +4,13 @@
 
 **One front panel for many radios. Use your ANAN, Hermes Lite 2, FlexRadio,
 Kenwood TS-890S or TS-990S, ELAD FDM-DUO, or a USB receiver from your
-Windows PC or Mac, with the same keys, meters and bandscope for each.**
+Windows PC, Mac or Linux PC, with the same keys, meters and bandscope for
+each.**
 
 [![Download](https://img.shields.io/github/v/release/lmacc/SDR-Workbench-Releases?label=Download)](https://github.com/lmacc/SDR-Workbench-Releases/releases/latest)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows)
 ![macOS 13 and later](https://img.shields.io/badge/macOS-13%2B%20%C2%B7%20Apple%20silicon%20%26%20Intel-555555?logo=apple)
+![Linux AppImage](https://img.shields.io/badge/Linux-AppImage%20%C2%B7%20Ubuntu%2022.04%2B-E95420?logo=linux&logoColor=white)
 [![Licence key](https://img.shields.io/badge/Licence%20key-PayPal-00457C?logo=paypal)](https://www.paypal.com/donate/?business=9XVP453VRC5GC&amount=20&no_recurring=1&item_name=SDR+Workbench.+For+a+licence+key+%28EUR+20+or+more%29%2C+put+your+PC+code+in+the+note.+73%2C+Leslie+EI5GJB&currency_code=EUR)
 
 <br clear="left">
@@ -33,6 +35,15 @@ nothing to sign in to.
 
 ## What's new
 
+**1.3.8** runs on Linux too, as an AppImage for Ubuntu 22.04 and later. On
+the TS-890S, TS-990S and Icoms the bandscope asks the radio for a narrower
+span as you zoom in, so the trace stays sharp, and Settings, Screen
+averages their sweeps. MULTIBAND has ten bands, each a split, a bell or a
+shelf. VST HOST and EQ RACK profiles keep their devices, holding either key
+lists your profiles, and closing with changes not saved asks what to do
+with them. RX1's filter width sets the transmit width too, a WWV key steps
+through the time stations, and the noise blanker has a DEFAULT key.
+
 **1.3.7** brings EXTENDED TX, in Settings, for transmitting outside the
 amateur bands where your licence allows it: ANANs and the Hermes Lite 2
 anywhere they tune, and FLEX radios where FlexRadio has opened them. A
@@ -47,13 +58,6 @@ RX1's span, with its own mode, filter, volume and AGC. Power calibration
 never keys a step that could go over your MAX POWER, and takes readings
 typed with a point or a comma. Before you calibrate, the ANANs now give
 close to what PWR says, and a width key on RX1 turns TX VAR off.
-
-**1.3.5** brings diversity to the FLEX-5000A with its RX2 board: RX2 joins
-RX1 on a second antenna, to null a noise both antennas hear or to lift a
-weak signal. The Diversity window is new for every radio with diversity,
-with a scope of the second antenna's gain and phase, RX1's level marked at
-its lowest so a null shows as a dip, and settings kept for each radio. The
-ANAN-10 and ANAN-100 work on Protocol 2 firmware too.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -151,7 +155,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A wattmeter on the panel, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A wattmeter on the panel, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.
@@ -164,6 +168,9 @@ From the [latest release](https://github.com/lmacc/SDR-Workbench-Releases/releas
   and 11 (64-bit).
 - **SDR-Workbench-&lt;version&gt;-macos.dmg**: for macOS 13 and later, on
   Apple silicon and Intel Macs.
+- **SDR-Workbench-&lt;version&gt;-x86_64.AppImage**: for Linux on a 64-bit
+  PC, Ubuntu 22.04 and later and other distributions of that age or newer.
+  Make it executable (`chmod +x`) and run it.
 - **libspecbleach** and **codec2 source zips**: the source of two libraries
   SDR Workbench uses, offered as their licence asks. You don't need them to
   run it.
@@ -189,6 +196,12 @@ it for you, so you only download it here the first time. If you have
 - **A USB receiver on a Mac:** install its library with
   [Homebrew](https://brew.sh): `brew install librtlsdr airspy airspyhf`. An
   SDRplay RSP needs SDRplay's own API from sdrplay.com.
+- **A USB receiver on Linux:** install its library from your distribution,
+  `sudo apt install rtl-sdr airspy airspyhf`, then plug the receiver in
+  again. An SDRplay RSP needs SDRplay's own API for Linux from sdrplay.com.
+- **A USB serial radio on Linux** (a Kenwood, an Icom, the FDM-DUO's CAT):
+  add yourself to the dialout group once, `sudo usermod -aG dialout $USER`,
+  then log out and back in.
 - **A FLEX-5000A:** SDR Workbench brings FlexRadio's own driver and offers
   to install it.
 - **An ELAD FDM-DUO:** connect its CAT USB socket for control and its

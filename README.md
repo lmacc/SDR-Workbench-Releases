@@ -35,6 +35,11 @@ nothing to sign in to.
 
 ## What's new
 
+**1.3.9** fixes a FLEX-5000A that showed no bandscope or waterfall after
+the EQ RACK had used the radio's own ASIO driver, and opens the radio's
+stream again by itself if it stops. Switched off, the EQ RACK now lets its
+input and output devices go, so other programs can use them.
+
 **1.3.8** runs on Linux too, as an AppImage for Ubuntu 22.04 and later. On
 the TS-890S, TS-990S and Icoms the bandscope asks the radio for a narrower
 span as you zoom in, so the trace stays sharp, and Settings, Screen
@@ -52,12 +57,6 @@ null its transmit carrier again, band by band, without keying. The VST
 HOST exports a chain to a file with every plugin's settings and imports it
 on another computer, and on the SDRs receive audio comes back after every
 over.
-
-**1.3.6** gives a FLEX-5000A without its RX2 board a second receiver inside
-RX1's span, with its own mode, filter, volume and AGC. Power calibration
-never keys a step that could go over your MAX POWER, and takes readings
-typed with a point or a comma. Before you calibrate, the ANANs now give
-close to what PWR says, and a width key on RX1 turns TX VAR off.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update

@@ -35,6 +35,15 @@ nothing to sign in to.
 
 ## What's new
 
+**1.4.0** brings NR5, a noise reduction trained on voice, beside NR3 and
+NR4 on every radio, with a lighter STANDARD and a more careful PREMIUM.
+Rotator talks Yaesu GS-232B straight to a controller on your network, such
+as a Metropwr RT2. With CTUN off a drag on the bandscope tunes the
+receiver, and PLAY LIVE and the voice keyer are heard on your speakers with
+MON on or off. The Hermes Lite 2 holds transmit, text CW on the TS-890S and
+TS-990S runs past 24 characters, and an over started with MOX stays on when
+the radio's PTT input lets go.
+
 **1.3.9** fixes a FLEX-5000A that showed no bandscope or waterfall after
 the EQ RACK had used the radio's own ASIO driver, and opens the radio's
 stream again by itself if it stops. Switched off, the EQ RACK now lets its
@@ -48,15 +57,6 @@ shelf. VST HOST and EQ RACK profiles keep their devices, holding either key
 lists your profiles, and closing with changes not saved asks what to do
 with them. RX1's filter width sets the transmit width too, a WWV key steps
 through the time stations, and the noise blanker has a DEFAULT key.
-
-**1.3.7** brings EXTENDED TX, in Settings, for transmitting outside the
-amateur bands where your licence allows it: ANANs and the Hermes Lite 2
-anywhere they tune, and FLEX radios where FlexRadio has opened them. A
-FLEX-5000A with its RX2 board gets RX3 inside RX1's span, and any 5000A can
-null its transmit carrier again, band by band, without keying. The VST
-HOST exports a chain to a file with every plugin's settings and imports it
-on another computer, and on the SDRs receive audio comes back after every
-over.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -138,7 +138,8 @@ the radio's own filters, its scope and its keys.*
 
 *The VST HOST runs your audio interface through your VST 3 plugins and out
 to your radios, in a row or side by side, with every delay lined up. Here a
-microphone goes through five plugins, one after another, at 96 kHz.*
+microphone goes through five plugins, one after another, at 96 kHz. EXPORT
+saves a chain with every plugin's settings, to IMPORT on another computer.*
 
 ![The Audio Analyser](docs/images/audio-analyser.png)
 
@@ -154,7 +155,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A wattmeter on the panel, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A wattmeter on the panel, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.

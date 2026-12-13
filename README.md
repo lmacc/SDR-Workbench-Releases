@@ -35,6 +35,16 @@ nothing to sign in to.
 
 ## What's new
 
+**1.5.0** brings PureSignal to the FLEX-5000A, from the radio's own
+transmit monitor or from a coupler on your amplifier into RX1 IN, with the
+pads it needs in the table below. The FLEX-3000 works over FireWire with
+its own ATU, and the Yaesu FTDX10, FTDX101D and FTDX101MP over USB. One of
+your SDR receivers can draw the band for the Yaesus, the TS-890S and the
+TS-990S, from the FTDX101's IF OUT, the TS-890S's ANT OUT or the TS-990S's
+RX OUT, and a click on it tunes the radio. In the EQ RACK, EDIT opens a
+plugin's window again, and exporting your settings says why if the file
+can't be saved where you chose.
+
 **1.4.0** brings NR5, a noise reduction trained on voice, beside NR3 and
 NR4 on every radio, with a lighter STANDARD and a more careful PREMIUM.
 Rotator talks Yaesu GS-232B straight to a controller on your network, such
@@ -49,18 +59,134 @@ the EQ RACK had used the radio's own ASIO driver, and opens the radio's
 stream again by itself if it stops. Switched off, the EQ RACK now lets its
 input and output devices go, so other programs can use them.
 
-**1.3.8** runs on Linux too, as an AppImage for Ubuntu 22.04 and later. On
-the TS-890S, TS-990S and Icoms the bandscope asks the radio for a narrower
-span as you zoom in, so the trace stays sharp, and Settings, Screen
-averages their sweeps. MULTIBAND has ten bands, each a split, a bell or a
-shelf. VST HOST and EQ RACK profiles keep their devices, holding either key
-lists your profiles, and closing with changes not saved asks what to do
-with them. RX1's filter width sets the transmit width too, a WWV key steps
-through the time stations, and the noise blanker has a DEFAULT key.
-
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
 window downloads a new version but never starts its installer.
+
+## PureSignal on the FLEX-5000A
+
+PureSignal measures the signal you are really sending and takes the
+distortion out before it goes. It needs a sample of that signal. On a
+FLEX-5000A you choose where the sample comes from in **Settings**, then
+**Transmitting**, then **PureSignal**, under **Feedback**.
+
+| Feedback | What it corrects | What to connect |
+|---|---|---|
+| **INTERNAL** | The 5000A's own PA, barefoot | Nothing. The radio's own transmit monitor samples its PA |
+| **COUPLER ON RX1 IN** | An amplifier after the 5000A | A coupler on the amplifier's output, through attenuator pads, into **RX1 IN** on the back of the radio |
+
+Transmit through ANT1, ANT2 or ANT3 as usual. RX1 IN only receives, and
+SDR Workbench switches the first receiver to it only while PureSignal is
+transmitting, then puts it back on your antenna. The FLEX-3000 has no
+PureSignal.
+
+**Without an amplifier,** choose **INTERNAL** and connect nothing. The
+radio samples its own PA inside.
+
+### With an amplifier: what you need
+
+**Never connect a coupler's sample port straight to RX1 IN.** Between the
+amplifier and RX1 IN you need all three of these:
+
+1. **A coupler on the amplifier's output.** Fit it in the coax between the
+   amplifier and your antenna, so it samples what the amplifier sends. It
+   must be rated for the amplifier's full power, and you need to know its
+   coupling, such as −30, −40 or −50 dB. If it has a forward and a
+   reflected sample port, use the forward one.
+2. **Attenuator pads after the coupler,** as many dB as the table below
+   gives for your amplifier and coupler.
+3. **Coax from the last pad to RX1 IN** on the back of the 5000A. Not RX2
+   IN, and not ANT1, ANT2 or ANT3.
+
+```
+5000A ANT1, 2 or 3 ---> amplifier ---> coupler ---> antenna
+                                          |
+                                     sample port
+                                          |
+                                   attenuator pads
+                                          |
+                               5000A RX1 IN (back panel)
+```
+
+Then choose **COUPLER ON RX1 IN** under **Feedback**.
+
+### How much attenuation
+
+RX1 IN reaches full scale at about 0 dBm. A −50 dB coupler on its own gives
+0 dBm at 100 W, so even then it overloads RX1 IN, and PureSignal can't
+correct a sample that is clipped. That is why the pads are needed.
+
+**The rule:** aim for about −25 dBm at RX1 IN at the amplifier's full PEP.
+So the coupler and the pads together must take off **the amplifier's PEP
+in dBm, plus 25 dB**. Anything within 10 dB either way works.
+
+| Amplifier PEP | Its power | Coupler and pads together | Pads after a −40 dB coupler | Pads after a −50 dB coupler |
+|---|---|---|---|---|
+| 100 W | +50 dBm | 75 dB | 35 dB | 25 dB |
+| 200 W | +53 dBm | 78 dB | 38 dB | 28 dB |
+| 400 W | +56 dBm | 81 dB | 41 dB | 31 dB |
+| 500 W | +57 dBm | 82 dB | 42 dB | 32 dB |
+| 1 kW | +60 dBm | 85 dB | 45 dB | 35 dB |
+| 1.5 kW | +62 dBm | 87 dB | 47 dB | 37 dB |
+
+For a coupler not in the table, the pads are the total less the coupler's
+figure. A −30 dB coupler at 400 W needs 81 − 30 = 51 dB of pads.
+
+### Checking the level
+
+After every over with PureSignal on, the **Message Centre**, under
+**VIEW**, gives the first receiver's peak in dBFS.
+
+1. Connect everything with all the pads in, and set the amplifier to low
+   power.
+2. Turn on **PURE SIGNAL** and **2 TONE** for a short over, then read the
+   peak.
+3. Add or take out pads until it reads right in the table below.
+4. Only then go up to full power, and read it again.
+5. A coupler's figure can change from band to band, so check the lowest
+   and the highest band you use.
+
+| Receiver 1's peak | What it means |
+|---|---|
+| Above −6 dBFS | Too strong. The message asks for more attenuation, so add a pad before going on |
+| −6 to −15 dBFS | Works, but another 10 dB of pad gives it room |
+| −15 to −40 dBFS | Right |
+| Below −40 dBFS | Weak. Take a pad out |
+
+### Making the pads
+
+A pad is three resistors. Two go from the signal to ground, one at each
+end, and the third is in series between them.
+
+```
+ IN  ●───┬───[ SERIES ]───┬───●  OUT
+         │                │
+      [SHUNT]          [SHUNT]
+         │                │
+ GND ●───┴────────────────┴───●  GND
+```
+
+| Pad | Each shunt resistor | Series resistor | What it gives |
+|---|---|---|---|
+| 3 dB | 300 Ω | 18 Ω | 3.0 dB |
+| 6 dB | 150 Ω | 36 Ω | 5.9 dB |
+| 10 dB | 100 Ω | 68 Ω | 9.6 dB |
+| 20 dB | 62 Ω | 240 Ω | 19.7 dB |
+
+These are ordinary E24 values, and each pad stays a good 50 Ω load both
+ways. For more, put pads one after another: 30 dB is a 20 and a 10, and 35
+dB is a 20, a 10 and a 6. Don't make one pad of 30 dB or more, because the
+signal leaks around it.
+
+- Use carbon film or metal film resistors, never wirewound, with the leads
+  as short as you can make them.
+- With a −40 or −50 dB coupler, ¼ W resistors are plenty up to 1.5 kW.
+  With a −30 dB coupler, use 2 W resistors in the first pad.
+- Build them on a scrap of copper clad board as the ground, in a small
+  metal box with a socket at each end, its case joined to both sockets.
+- Join the coupler, the pads and RX1 IN with coax.
+- Ready made inline attenuators, 10, 20 or 30 dB in BNC or SMA, do the same
+  job.
 
 ## The EQ RACK
 
@@ -87,13 +213,16 @@ transmitting.*
   200D, 10 and 100 on Protocol 2 or Protocol 1, with PureSignal, and
   diversity on those with two ADCs.
 - **Hermes Lite 2** and the openHPSDR Metis boards.
-- **FlexRadio:** the FLEX-5000A and 5000C on FireWire (Windows only), with
-  the 5000A's ATU from the panel, its transmit carrier null, diversity and
-  RX3 with its RX2 board and a second receiver in RX1's span without it,
-  and the FLEX-6000 and 8000
+- **FlexRadio:** the FLEX-5000A, 5000C and 3000 on FireWire (Windows only),
+  with PureSignal on the 5000A, the 5000A's ATU from the panel, its transmit
+  carrier null, diversity and RX3 with its RX2 board and a second receiver
+  in RX1's span without it, the FLEX-3000's own ATU, and the FLEX-6000 and 8000
   series over your network, with the radio's own settings and the
   FLEX-8000's APD.
-- **Kenwood:** the TS-890S and TS-990S, over USB or over your network.
+- **Kenwood:** the TS-890S and TS-990S, over USB or over your network,
+  with one of your SDR receivers as a wider panadapter if you like.
+- **Yaesu:** the FTDX10, FTDX101D and FTDX101MP over USB, with one of your
+  SDR receivers as the panadapter, on the FTDX101's IF OUT or the antenna.
 - **ELAD:** the FDM-DUO, with its bandscope, and the receive-only
   FDM-DUOr, over USB.
 - **Expert Electronics:** the SunSDR2 DX and SunSDR2 PRO over your network,
@@ -155,7 +284,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A wattmeter on the panel, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A wattmeter on the panel, a bandscope on the Kenwoods and Icoms that stays sharp as you zoom in, a ten band MULTIBAND in the EQ RACK, VST HOST and EQ RACK profiles that keep their devices, a WWV key for the time stations, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.
@@ -191,6 +320,9 @@ it for you, so you only download it here the first time. If you have
 - **A Kenwood:** for USB, install Kenwood's virtual COM port driver so the
   radio's ports appear. For the network, set up the radio's LAN screen with
   its address and login.
+- **A Yaesu:** install Yaesu's Virtual COM Port driver, and choose the
+  radio's Enhanced COM Port in Add Radio. The Standard COM Port keys the
+  transmitter, so SDR Workbench never opens it.
 - **A USB receiver on Windows:** if Windows has it on the wrong driver,
   SDR Workbench offers to fix it for you the first time.
 - **A USB receiver on a Mac:** install its library with
@@ -199,10 +331,11 @@ it for you, so you only download it here the first time. If you have
 - **A USB receiver on Linux:** install its library from your distribution,
   `sudo apt install rtl-sdr airspy airspyhf`, then plug the receiver in
   again. An SDRplay RSP needs SDRplay's own API for Linux from sdrplay.com.
-- **A USB serial radio on Linux** (a Kenwood, an Icom, the FDM-DUO's CAT):
+- **A USB serial radio on Linux** (a Kenwood, an Icom, a Yaesu, the
+  FDM-DUO's CAT):
   add yourself to the dialout group once, `sudo usermod -aG dialout $USER`,
   then log out and back in.
-- **A FLEX-5000A:** SDR Workbench brings FlexRadio's own driver and offers
+- **A FLEX-5000A or FLEX-3000:** SDR Workbench brings FlexRadio's own driver and offers
   to install it.
 - **An ELAD FDM-DUO:** connect its CAT USB socket for control and its
   receiver USB socket for the bandscope. Install the radio's USB driver
@@ -314,7 +447,7 @@ responsible for your station: for how it is set up, and for operating it
 within your licence and the regulations that apply to you.
 
 SDR Workbench is not made by or endorsed by Apache Labs, FlexRadio,
-JVCKENWOOD or ELAD. ANAN is a trademark of Apache Labs. TS-890S, TS-990S and
+JVCKENWOOD, ELAD, Icom, Expert Electronics or Yaesu. ANAN is a trademark of Apache Labs. TS-890S, TS-990S and
 KENWOOD are trademarks of JVCKENWOOD.
 
 ## Problems and suggestions

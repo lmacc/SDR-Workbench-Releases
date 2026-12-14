@@ -36,6 +36,15 @@ nothing to sign in to.
 
 ## What's new
 
+**1.7.0** gives the VST HOST a Transmitter output, as the EQ RACK has. Wire
+your plugins into it and they are what PC sends, whatever your interface.
+With Windows, Mac or Linux audio you can choose Transmitter as the Output
+and open no output device at all. On the FLEX-5000A you choose the socket
+you transmit from, the front MIC, LINE IN or the balanced BAL LINE IN, and
+on the FLEX-3000 its MIC or the line input on its DB9 socket. The 5000A's
+front MIC is now heard when you transmit, and a SunSDR2 PRO waits for a
+slow radio and tries again by itself, even when it was added as a DX.
+
 **1.6.0** brings a screen recorder. RECORD, PAUSE and SAVE make an MP4
 video of the SDR Workbench window with its sound, and PAUSE leaves out
 what you would rather not share. Size in Settings makes all of SDR
@@ -54,15 +63,6 @@ TS-990S, from the FTDX101's IF OUT, the TS-890S's ANT OUT or the TS-990S's
 RX OUT, and a click on it tunes the radio. In the EQ RACK, EDIT opens a
 plugin's window again, and exporting your settings says why if the file
 can't be saved where you chose.
-
-**1.4.0** brings NR5, a noise reduction trained on voice, beside NR3 and
-NR4 on every radio, with a lighter STANDARD and a more careful PREMIUM.
-Rotator talks Yaesu GS-232B straight to a controller on your network, such
-as a Metropwr RT2. With CTUN off a drag on the bandscope tunes the
-receiver, and PLAY LIVE and the voice keyer are heard on your speakers with
-MON on or off. The Hermes Lite 2 holds transmit, text CW on the TS-890S and
-TS-990S runs past 24 characters, and an over started with MOX stays on when
-the radio's PTT input lets go.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -219,7 +219,8 @@ transmitting.*
   diversity on those with two ADCs.
 - **Hermes Lite 2** and the openHPSDR Metis boards.
 - **FlexRadio:** the FLEX-5000A, 5000C and 3000 on FireWire (Windows only),
-  with PureSignal on the 5000A, the 5000A's ATU from the panel, its transmit
+  with PureSignal on the 5000A, its MIC, LINE IN and BAL LINE IN to transmit
+  from, the 5000A's ATU from the panel, its transmit
   carrier null, diversity and RX3 with its RX2 board and a second receiver
   in RX1's span without it, the FLEX-3000's own ATU, and the FLEX-6000 and 8000
   series over your network, with the radio's own settings, its
@@ -273,7 +274,8 @@ the radio's own filters, its scope and its keys.*
 *The VST HOST runs your audio interface through your VST 3 plugins and out
 to your radios, in a row or side by side, with every delay lined up. Here a
 microphone goes through five plugins, one after another, at 96 kHz. EXPORT
-saves a chain with every plugin's settings, to IMPORT on another computer.*
+saves a chain with every plugin's settings, to IMPORT on another computer.
+Its Transmitter output sends the plugins straight to your radio.*
 
 ![The Audio Analyser](docs/images/audio-analyser.png)
 
@@ -289,7 +291,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, bandscope looks and waterfall palettes of your own, a rotator on the map, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A wattmeter on the panel, a bandscope on the Kenwoods and Icoms that stays sharp as you zoom in, a ten band MULTIBAND in the EQ RACK, VST HOST and EQ RACK profiles that keep their devices, a WWV key for the time stations, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, NR5 beside NR3 and NR4 on every radio, a drag on the bandscope that tunes with CTUN off, bandscope looks and waterfall palettes of your own, a rotator on the map, with a GS-232B controller straight on your network, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A wattmeter on the panel, a bandscope on the Kenwoods and Icoms that stays sharp as you zoom in, a ten band MULTIBAND in the EQ RACK, VST HOST and EQ RACK profiles that keep their devices, a WWV key for the time stations, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.

@@ -27,13 +27,23 @@ the receiver you click, and its outline shows which one that is.*
 You learn one panel and use it with every radio you own. SDR Workbench shows
 only what the radio in front of it can do, so a receiver shows no transmit
 keys and a Kenwood shows the Kenwood's own filters. The panel lays itself
-out to fit your screen, from a laptop to a wide monitor, and you can move
-any group of controls with Ctrl+E.
+out to fit your screen, from a laptop to a wide monitor, Size makes all of
+it larger on a big screen, and you can move any group of controls with
+Ctrl+E.
 
 Everything runs on your own computer. There is no account to make and
 nothing to sign in to.
 
 ## What's new
+
+**1.6.0** brings a screen recorder. RECORD, PAUSE and SAVE make an MP4
+video of the SDR Workbench window with its sound, and PAUSE leaves out
+what you would rather not share. Size in Settings makes all of SDR
+Workbench larger, up to 200%, for big and very wide screens. On the FLEX
+6000 and 8000 the RX in list offers the radio's receive-only inputs, such
+as RX A and RX B, kept for each band while you transmit on the ANT key.
+The newer Brick 2 units on Protocol 2 firmware are in Add Radio, and PLAY
+LIVE plays during an over you have already keyed.
 
 **1.5.0** brings PureSignal to the FLEX-5000A, from the radio's own
 transmit monitor or from a coupler on your amplifier into RX1 IN, with the
@@ -53,11 +63,6 @@ receiver, and PLAY LIVE and the voice keyer are heard on your speakers with
 MON on or off. The Hermes Lite 2 holds transmit, text CW on the TS-890S and
 TS-990S runs past 24 characters, and an over started with MOX stays on when
 the radio's PTT input lets go.
-
-**1.3.9** fixes a FLEX-5000A that showed no bandscope or waterfall after
-the EQ RACK had used the radio's own ASIO driver, and opens the radio's
-stream again by itself if it stops. Switched off, the EQ RACK now lets its
-input and output devices go, so other programs can use them.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -217,8 +222,8 @@ transmitting.*
   with PureSignal on the 5000A, the 5000A's ATU from the panel, its transmit
   carrier null, diversity and RX3 with its RX2 board and a second receiver
   in RX1's span without it, the FLEX-3000's own ATU, and the FLEX-6000 and 8000
-  series over your network, with the radio's own settings and the
-  FLEX-8000's APD.
+  series over your network, with the radio's own settings, its
+  receive-only inputs and the FLEX-8000's APD.
 - **Kenwood:** the TS-890S and TS-990S, over USB or over your network,
   with one of your SDR receivers as a wider panadapter if you like.
 - **Yaesu:** the FTDX10, FTDX101D and FTDX101MP over USB, with one of your

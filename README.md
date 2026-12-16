@@ -36,6 +36,19 @@ nothing to sign in to.
 
 ## What's new
 
+**1.8.0** lets you shape what you hear as you shape your transmit audio.
+The EQ RACK has a RECEIVE side, and the VST HOST takes what you hear
+through your plugins with its Receiver and Listen boxes, with your
+transmit settings left as they are. Settings, Sound shows where your audio
+goes in two rows, Receive and Transmit, and ADD OUTPUT plays what you hear
+on up to four more devices. One Interface choice puts your ASIO driver in
+for the speakers and the microphone both, with less delay on the
+microphone. The Yaesu FTDX3000 works over USB, with your SDR as its
+panadapter. A FLEX 6000 or 8000 can make RX2 a second slice on RX1's
+panadapter, and its panadapter shows more detail. Transmitting from the
+computer starts and ends without a click, and a SunSDR2 on newer firmware
+connects.
+
 **1.7.0** gives the VST HOST a Transmitter output, as the EQ RACK has. Wire
 your plugins into it and they are what PC sends, whatever your interface.
 With Windows, Mac or Linux audio you can choose Transmitter as the Output
@@ -53,16 +66,6 @@ Workbench larger, up to 200%, for big and very wide screens. On the FLEX
 as RX A and RX B, kept for each band while you transmit on the ANT key.
 The newer Brick 2 units on Protocol 2 firmware are in Add Radio, and PLAY
 LIVE plays during an over you have already keyed.
-
-**1.5.0** brings PureSignal to the FLEX-5000A, from the radio's own
-transmit monitor or from a coupler on your amplifier into RX1 IN, with the
-pads it needs in the table below. The FLEX-3000 works over FireWire with
-its own ATU, and the Yaesu FTDX10, FTDX101D and FTDX101MP over USB. One of
-your SDR receivers can draw the band for the Yaesus, the TS-890S and the
-TS-990S, from the FTDX101's IF OUT, the TS-890S's ANT OUT or the TS-990S's
-RX OUT, and a click on it tunes the radio. In the EQ RACK, EDIT opens a
-plugin's window again, and exporting your settings says why if the file
-can't be saved where you chose.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -197,9 +200,10 @@ signal leaks around it.
 
 ![The EQ RACK](docs/images/eq-rack.png)
 
-*The EQ RACK is SDR Workbench's own set of transmit audio units, from an EQ
-and compressors to a limiter, with your own VST 3 plugins among them, on
-every radio that transmits. It works like the VST HOST. Draw a line from one
+*The EQ RACK is SDR Workbench's own set of audio units, from an EQ and
+compressors to a limiter, with your own VST 3 plugins among them, for your
+transmit audio on every radio that transmits and, on its RECEIVE side, for
+what you hear. It works like the VST HOST. Draw a line from one
 unit to the next, run units side by side and they are lined up in time, and
 set each unit's level with its own GAIN and meter. ARRANGE lays the board out
 for you. Here a Volt 476 audio interface's LINE IN 3/4 goes through eleven
@@ -224,11 +228,12 @@ transmitting.*
   carrier null, diversity and RX3 with its RX2 board and a second receiver
   in RX1's span without it, the FLEX-3000's own ATU, and the FLEX-6000 and 8000
   series over your network, with the radio's own settings, its
-  receive-only inputs and the FLEX-8000's APD.
+  receive-only inputs, two slices on one panadapter and the FLEX-8000's APD.
 - **Kenwood:** the TS-890S and TS-990S, over USB or over your network,
   with one of your SDR receivers as a wider panadapter if you like.
-- **Yaesu:** the FTDX10, FTDX101D and FTDX101MP over USB, with one of your
-  SDR receivers as the panadapter, on the FTDX101's IF OUT or the antenna.
+- **Yaesu:** the FTDX10, FTDX101D, FTDX101MP and FTDX3000 over USB, with one
+  of your SDR receivers as the panadapter, on the FTDX101's or FTDX3000's IF
+  OUT or the antenna.
 - **ELAD:** the FDM-DUO, with its bandscope, and the receive-only
   FDM-DUOr, over USB.
 - **Expert Electronics:** the SunSDR2 DX and SunSDR2 PRO over your network,
@@ -275,7 +280,8 @@ the radio's own filters, its scope and its keys.*
 to your radios, in a row or side by side, with every delay lined up. Here a
 microphone goes through five plugins, one after another, at 96 kHz. EXPORT
 saves a chain with every plugin's settings, to IMPORT on another computer.
-Its Transmitter output sends the plugins straight to your radio.*
+Its Transmitter output sends the plugins straight to your radio, and
+Receiver and Listen take what you hear through them too.*
 
 ![The Audio Analyser](docs/images/audio-analyser.png)
 

@@ -279,6 +279,15 @@ and filter, and the bandscope comes from the radio itself.*
 *A Kenwood TS-890S. The radio does its own processing, so the panel works
 the radio's own filters, its scope and its keys.*
 
+![An SDR receiver as the panadapter for a Kenwood or Yaesu](docs/images/sdr-panadapter.png)
+
+*Any of your SDR receivers can be the panadapter for a Kenwood TS-890S or
+TS-990S, or a Yaesu FTDX101, FTDX10 or FTDX3000. Connect the SDR to the
+radio's ANT OUT or IF OUT, and to the computer by USB. SDR Workbench shows
+the SDR's wider view as the bandscope, tuned along with the radio over CAT.
+Choose the SDR in Settings, Radio, Panadapter. The user guide says which
+jack to use on each radio.*
+
 ## A closer look
 
 ![The VST HOST](docs/images/vst-host.png)

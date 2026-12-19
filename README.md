@@ -36,6 +36,17 @@ nothing to sign in to.
 
 ## What's new
 
+**1.9.0** lets you work a FLEX 6000 or 8000 from anywhere through
+SmartLink: SMARTLINK in Add Radio signs in and lists your radios. VIEW,
+Light Mode turns every window light, and your graphics card now draws the
+bandscope and waterfall. The meter pops out as its face alone, to put
+anywhere at any size, and two cross-needle faces show forward and reflected
+power with the SWR where the needles cross. Right click the bandscope to
+add a FLEX slice, paddles in a FLEX-5000A's or FLEX-3000's KEY jack send
+CW, and the EQ RACK has a GRAPHIC EQ. Your SDR receiver's own controls and
+its CAL are under Settings, Radio, Panadapter, and the FTDX3000 connects
+on older firmware.
+
 **1.8.0** lets you shape what you hear as you shape your transmit audio.
 The EQ RACK has a RECEIVE side, and the VST HOST takes what you hear
 through your plugins with its Receiver and Listen boxes, with your
@@ -57,15 +68,6 @@ you transmit from, the front MIC, LINE IN or the balanced BAL LINE IN, and
 on the FLEX-3000 its MIC or the line input on its DB9 socket. The 5000A's
 front MIC is now heard when you transmit, and a SunSDR2 PRO waits for a
 slow radio and tries again by itself, even when it was added as a DX.
-
-**1.6.0** brings a screen recorder. RECORD, PAUSE and SAVE make an MP4
-video of the SDR Workbench window with its sound, and PAUSE leaves out
-what you would rather not share. Size in Settings makes all of SDR
-Workbench larger, up to 200%, for big and very wide screens. On the FLEX
-6000 and 8000 the RX in list offers the radio's receive-only inputs, such
-as RX A and RX B, kept for each band while you transmit on the ANT key.
-The newer Brick 2 units on Protocol 2 firmware are in Add Radio, and PLAY
-LIVE plays during an over you have already keyed.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -221,14 +223,15 @@ transmitting.*
 - **Apache Labs:** the ANAN G2, 7000DLE and 8000DLE, and the ANAN 100D,
   200D, 10 and 100 on Protocol 2 or Protocol 1, with PureSignal, and
   diversity on those with two ADCs.
-- **Hermes Lite 2** and the openHPSDR Metis boards.
+- **Hermes Lite 2**, the EU1SW Brick 2 and the openHPSDR Metis boards.
 - **FlexRadio:** the FLEX-5000A, 5000C and 3000 on FireWire (Windows only),
   with PureSignal on the 5000A, its MIC, LINE IN and BAL LINE IN to transmit
   from, the 5000A's ATU from the panel, its transmit
   carrier null, diversity and RX3 with its RX2 board and a second receiver
   in RX1's span without it, the FLEX-3000's own ATU, and the FLEX-6000 and 8000
   series over your network, with the radio's own settings, its
-  receive-only inputs, two slices on one panadapter and the FLEX-8000's APD.
+  receive-only inputs, two slices on one panadapter and the FLEX-8000's APD,
+  at home or from anywhere through SmartLink.
 - **Kenwood:** the TS-890S and TS-990S, over USB or over your network,
   with one of your SDR receivers as a wider panadapter if you like.
 - **Yaesu:** the FTDX10, FTDX101D, FTDX101MP and FTDX3000 over USB, with one
@@ -297,7 +300,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, NR5 beside NR3 and NR4 on every radio, a drag on the bandscope that tunes with CTUN off, bandscope looks and waterfall palettes of your own, a rotator on the map, with a GS-232B controller straight on your network, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A wattmeter on the panel, a bandscope on the Kenwoods and Icoms that stays sharp as you zoom in, a ten band MULTIBAND in the EQ RACK, VST HOST and EQ RACK profiles that keep their devices, a WWV key for the time stations, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: a screen recorder for the SDR Workbench window, Size for big screens, a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, NR5 beside NR3 and NR4 on every radio, a drag on the bandscope that tunes with CTUN off, bandscope looks and waterfall palettes of your own, a rotator on the map, with a GS-232B controller straight on your network, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A wattmeter on the panel, a bandscope on the Kenwoods and Icoms that stays sharp as you zoom in, a ten band MULTIBAND in the EQ RACK, VST HOST and EQ RACK profiles that keep their devices, a WWV key for the time stations, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.

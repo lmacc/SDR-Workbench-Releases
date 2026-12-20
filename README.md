@@ -36,6 +36,14 @@ nothing to sign in to.
 
 ## What's new
 
+**1.9.2** lets a FLEX 6000 or 8000 put its slices on any panadapter. Right
+click a bandscope and choose Add a slice here, and on a 6600 or 8600 RX2,
+RX3 and RX4 can share one panadapter or sit on different ones. A panadapter
+stays with its slices when its own receiver closes. PC SPEAKERS, beside
+EXTERNAL SPEAKER in Settings, Sound, lets you hear the radio's own speaker
+alone, with this computer quiet. You can set how long a tooltip waits
+before it shows, and Settings, Radio, Options scrolls on a smaller screen.
+
 **1.9.1** lets a FLEX 6000 or 8000 transmit on whichever receiver you
 select, with TX FOLLOWS RX in Settings, Radio, Options. RX VAR and TX VAR
 join VAR 1 and VAR 2, so you can receive on one filter and transmit on
@@ -59,19 +67,6 @@ add a FLEX slice, paddles in a FLEX-5000A's or FLEX-3000's KEY jack send
 CW, and the EQ RACK has a GRAPHIC EQ. Your SDR receiver's own controls and
 its CAL are under Settings, Radio, Panadapter, and the FTDX3000 connects
 on older firmware.
-
-**1.8.0** lets you shape what you hear as you shape your transmit audio.
-The EQ RACK has a RECEIVE side, and the VST HOST takes what you hear
-through your plugins with its Receiver and Listen boxes, with your
-transmit settings left as they are. Settings, Sound shows where your audio
-goes in two rows, Receive and Transmit, and ADD OUTPUT plays what you hear
-on up to four more devices. One Interface choice puts your ASIO driver in
-for the speakers and the microphone both, with less delay on the
-microphone. The Yaesu FTDX3000 works over USB, with your SDR as its
-panadapter. A FLEX 6000 or 8000 can make RX2 a second slice on RX1's
-panadapter, and its panadapter shows more detail. Transmitting from the
-computer starts and ends without a click, and a SunSDR2 on newer firmware
-connects.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -234,7 +229,7 @@ transmitting.*
   carrier null, diversity and RX3 with its RX2 board and a second receiver
   in RX1's span without it, the FLEX-3000's own ATU, and the FLEX-6000 and 8000
   series over your network, with the radio's own settings, its
-  receive-only inputs, two slices on one panadapter and the FLEX-8000's APD,
+  receive-only inputs, slices on any panadapter and the FLEX-8000's APD,
   at home or from anywhere through SmartLink.
 - **Kenwood:** the TS-890S and TS-990S, over USB or over your network,
   with one of your SDR receivers as a wider panadapter if you like.
@@ -313,7 +308,7 @@ takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: a screen recorder for the SDR Workbench window, Size for big screens, a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, NR5 beside NR3 and NR4 on every radio, a drag on the bandscope that tunes with CTUN off, bandscope looks and waterfall palettes of your own, a rotator on the map, with a GS-232B controller straight on your network, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A, LP-500 and LP-700 wattmeters on the panel, a bandscope on the Kenwoods and Icoms that stays sharp as you zoom in, a ten band MULTIBAND in the EQ RACK, VST HOST and EQ RACK profiles that keep their devices, a WWV key for the time stations, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+There is much more: Settings, Sound showing where your audio goes, with what you hear on up to four more devices and one Interface choice for your ASIO driver, a screen recorder for the SDR Workbench window, Size for big screens, a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, NR5 beside NR3 and NR4 on every radio, a drag on the bandscope that tunes with CTUN off, bandscope looks and waterfall palettes of your own, a rotator on the map, with a GS-232B controller straight on your network, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, the transmit filter on the bandscope, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A, LP-500 and LP-700 wattmeters on the panel, a bandscope on the Kenwoods and Icoms that stays sharp as you zoom in, a ten band MULTIBAND in the EQ RACK, VST HOST and EQ RACK profiles that keep their devices, a WWV key for the time stations, a logbook, a DX cluster with alerts, CW, RTTY and PSK
 decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.

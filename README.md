@@ -36,6 +36,17 @@ nothing to sign in to.
 
 ## What's new
 
+**1.9.5** adds the Interpreter, so you can talk with stations in another
+language. You speak your own and your voice goes out in theirs, and you hear
+them in yours, on every radio and through FreeDV. Google does the
+translating, or your own PC does, with no key and nothing you say leaving
+it. Settings has twenty pages where there were 47, with more to set on each
+and a picture of what it does. Your recorded calls are keys on the panel,
+Ctrl+Z takes back a change while you arrange it, and every window opens
+where you left it. On a FLEX 6000 or 8000 you can drag any slice's filter.
+FreeDV works properly from the radio's own PTT, and CW Weight on a
+FLEX-3000 or 5000A leaves the speed alone.
+
 **1.9.4** adds PHONES beside MUTE, which swaps your speakers for your
 headphones on every radio, each at its own volume. PWR LIMIT keeps PWR and
 TUNE under a figure you set. PureSignal finds an amplifier's delay by
@@ -55,14 +66,6 @@ SPEAKERS each turn on and off by themselves on every radio: on a Kenwood,
 Icom, Yaesu or FDM-DUO, SDR Workbench quiets the radio's own speaker and
 puts it back as it was. PureSignal works on a remote G2, and RX BYPASS ON
 TX chooses where a G2's PureSignal sample comes from.
-
-**1.9.2** lets a FLEX 6000 or 8000 put its slices on any panadapter. Right
-click a bandscope and choose Add a slice here, and on a 6600 or 8600 RX2,
-RX3 and RX4 can share one panadapter or sit on different ones. A panadapter
-stays with its slices when its own receiver closes. PC SPEAKERS, beside
-EXTERNAL SPEAKER in Settings, Sound, lets you hear the radio's own speaker
-alone, with this computer quiet. You can set how long a tooltip waits
-before it shows, and Settings, Radio, Options scrolls on a smaller screen.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -299,15 +302,16 @@ four holds to compare before and after, and levels, loudness and distortion.*
 
 ![Settings](docs/images/settings.png)
 
-*All the settings are in one window. Type a word in Find a setting and it
-takes you straight there.*
+*All the settings are in one window, twenty pages with what belongs together
+on each. Type a word in Find a setting and it takes you straight there.*
 
 ![A picture behind the bandscope](docs/images/picture-behind-bandscope.png)
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: Light Mode for every window, the bandscope and waterfall drawn by your graphics card, a meter that pops out to any size with two cross-needle faces, paddles in a FLEX-5000A's or FLEX-3000's KEY jack, a GRAPHIC EQ in the EQ RACK, Settings, Sound showing where your audio goes, with what you hear on up to four more devices and one Interface choice for your ASIO driver, a screen recorder for the SDR Workbench window, Size for big screens, a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, NR5 beside NR3 and NR4 on every radio, a drag on the bandscope that tunes with CTUN off, bandscope looks and waterfall palettes of your own, a rotator on the map, with a GS-232B controller straight on your network, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, a receive and a transmit filter of your own on RX VAR and TX VAR, the transmit filter on the bandscope, AUTO LEVEL to keep the noise floor in view as you change band, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A, LP-500 and LP-700 wattmeters on the panel, 4O3A's Power Genius XL and Tuner Genius XL over your network, the Icom RC-28 to tune any radio, a bandscope on the Kenwoods and Icoms that stays sharp as you zoom in, a ten band MULTIBAND in the EQ RACK, VST HOST and EQ RACK profiles that keep their devices, a WWV key for the time stations, a logbook, a DX cluster with alerts, CW, RTTY and PSK
-decoding, FreeDV, recording and playback, KiwiSDR and UberSDR receivers
+There is much more: Light Mode for every window, the bandscope and waterfall drawn by your graphics card, a meter that pops out to any size with two cross-needle faces, paddles in a FLEX-5000A's or FLEX-3000's KEY jack, a GRAPHIC EQ in the EQ RACK, EXTERNAL SPEAKER and PC SPEAKERS to choose the radio's own speaker, the computer's or both, Settings, Sound showing where your audio goes, with what you hear on up to four more devices and one Interface choice for your ASIO driver, a screen recorder for the SDR Workbench window, Size for big screens, tooltips that wait as long as you like, a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, NR5 beside NR3 and NR4 on every radio, a drag on the bandscope that tunes with CTUN off, bandscope looks and waterfall palettes of your own, a rotator on the map, with a GS-232B controller straight on your network, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, a receive and a transmit filter of your own on RX VAR and TX VAR, the transmit filter on the bandscope, AUTO LEVEL to keep the noise floor in view as you change band, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer with its messages on the panel, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A, LP-500 and LP-700 wattmeters on the panel, 4O3A's Power Genius XL and Tuner Genius XL over your network, the Icom RC-28 to tune any radio, a bandscope on the Kenwoods and Icoms that stays sharp as you zoom in, a ten band MULTIBAND in the EQ RACK, VST HOST and EQ RACK profiles that keep their devices, a WWV key for the time stations, a logbook, a DX cluster with alerts, CW, RTTY and PSK
+decoding, FreeDV, an Interpreter that translates your voice and the stations you hear,
+recording and playback, KiwiSDR and UberSDR receivers
 tuned along with your radio, CAT and TCI for your other programs, and
 operating from away from home through a Raspberry Pi.
 

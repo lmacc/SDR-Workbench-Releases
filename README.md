@@ -3,9 +3,8 @@
 # SDR Workbench
 
 **One front panel for many radios. Use your ANAN, Hermes Lite 2, FlexRadio,
-Kenwood TS-890S or TS-990S, ELAD FDM-DUO, or a USB receiver from your
-Windows PC, Mac or Linux PC, with the same keys, meters and bandscope for
-each.**
+Kenwood, Icom, Yaesu, SunSDR2, ELAD or a USB receiver from your Windows PC,
+Mac or Linux PC, with the same keys, meters and bandscope for each.**
 
 [![Download](https://img.shields.io/github/v/release/lmacc/SDR-Workbench-Releases?label=Download)](https://github.com/lmacc/SDR-Workbench-Releases/releases/latest)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows)
@@ -36,6 +35,16 @@ nothing to sign in to.
 
 ## What's new
 
+**1.9.6** adds SSTV, so you can send and receive pictures on every radio, in
+36 modes. Callsign on the Waterfall sends your callsign in letters that show
+on everyone's waterfall. The ANAN 10, 100, 100D and 200D have PureSignal on
+Protocol 1 too, and the 100D and 200D have diversity there. Each receiver has
+its own volume bar on the panel, the Audio Analyser listens to any receiver,
+with up to four open side by side, and the screen recorder can take all of
+SDR Workbench's windows or just one. The paddles on a FLEX-3000 or 5000A key
+cleanly, you can drag right across the band again on a FLEX-3000, and the
+Interpreter's translation goes out at full level.
+
 **1.9.5** adds the Interpreter, so you can talk with stations in another
 language. You speak your own and your voice goes out in theirs, and you hear
 them in yours, on every radio and through FreeDV. Google does the
@@ -56,16 +65,6 @@ Workbench, and the audio recorder has PAUSE. The FLEX-3000 sends voice and
 CW at the right speed and has its tuner's settings, CW from paddles is
 even, the SunSDR2 DX transmits on 2 m, and FreeDV stays clear of your voice
 processing.
-
-**1.9.3** sends FreeDV from MOX, your radio's PTT and a footswitch as well
-as the MIC key, and ends each over with its closing frame so your callsign
-gets out. MON plays your own voice during an over, not the modem's noise.
-RADEV2 joins RADEV1, and the FreeDV Reporter window filters any column,
-asks stations to QSY and keeps your messages. EXTERNAL SPEAKER and PC
-SPEAKERS each turn on and off by themselves on every radio: on a Kenwood,
-Icom, Yaesu or FDM-DUO, SDR Workbench quiets the radio's own speaker and
-puts it back as it was. PureSignal works on a remote G2, and RX BYPASS ON
-TX chooses where a G2's PureSignal sample comes from.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -218,44 +217,60 @@ transmitting.*
 
 ## The radios it works with
 
-- **Apache Labs:** the ANAN G2, 7000DLE and 8000DLE, and the ANAN 100D,
-  200D, 10 and 100 on Protocol 2 or Protocol 1, with PureSignal, and
-  diversity on those with two ADCs.
-- **Hermes Lite 2**, the EU1SW Brick 2 and the openHPSDR Metis boards.
-- **FlexRadio:** the FLEX-5000A, 5000C and 3000 on FireWire (Windows only),
-  with PureSignal on the 5000A, its MIC, LINE IN and BAL LINE IN to transmit
-  from, the 5000A's ATU from the panel, its transmit
-  carrier null, diversity and RX3 with its RX2 board and a second receiver
-  in RX1's span without it, the FLEX-3000's own ATU, and the FLEX-6000 and 8000
-  series over your network, with the radio's own settings, its
-  receive-only inputs, slices on any panadapter, TX FOLLOWS RX to transmit
-  on the receiver you select, REMOTE ON and REBOOT, and the FLEX-8000's APD,
-  at home or from anywhere through SmartLink.
-- **Kenwood:** the TS-890S and TS-990S, over USB or over your network,
-  with one of your SDR receivers as a wider panadapter if you like.
-- **Yaesu:** the FTDX10, FTDX101D, FTDX101MP and FTDX3000 over USB, with one
-  of your SDR receivers as the panadapter, on the FTDX101's or FTDX3000's IF
-  OUT or the antenna.
-- **ELAD:** the FDM-DUO, with its bandscope, and the receive-only
-  FDM-DUOr, over USB.
-- **Expert Electronics:** the SunSDR2 DX and SunSDR2 PRO over your network,
-  both receivers as IQ, and 2 m on the DX. The firmware that comes with
-  ExpertSDR3 2.0, 97 and later, is not supported yet, so stay on 88.8.
-- **Icom:** the IC-7300, IC-7300MK2, IC-7610 and IC-7760 over USB, and the
-  IC-7300MK2, IC-7610 and IC-7760 over your network, with their own scope.
-- **USB receivers:** RTL-SDR dongles, the Airspy R2, Mini, HF+ and HF+
-  Discovery, the SDRplay RSP family, and the RX888 MkII (Windows only).
-- **The simulator,** so you can learn the panel before you connect anything.
+| Radio | Link | State |
+|---|---|---|
+| **Apache Labs** | | |
+| ANAN G2 (Saturn) | LAN, openHPSDR Protocol 2 | Works: four receivers, transmit, PureSignal, diversity |
+| ANAN-8000DLE | LAN, Protocol 2 | Works: 200 W, PureSignal from its own coupler |
+| ANAN-7000DLE | LAN, Protocol 2 | Works: 100 W, PureSignal from its own coupler |
+| ANAN-100, ANAN-10 | LAN, Protocol 2 or Protocol 1 | Works: 100 W and 10 W, PureSignal |
+| ANAN-100D, ANAN-200D | LAN, Protocol 2 or Protocol 1 | Works: two ADCs, PureSignal, diversity |
+| **openHPSDR** | | |
+| Hermes Lite 2 | LAN, Protocol 1 | Works: four receivers, 5 W |
+| EU1SW Brick 2 | LAN, Protocol 2 or Protocol 1 | Works: PureSignal and the second receiver |
+| Metis, Mercury and Penelope boards | LAN, Protocol 1 | Works |
+| **FlexRadio** | | |
+| FLEX-5000A | FireWire, Windows only | Works: RX2, diversity, PureSignal, the ATU |
+| FLEX-5000C | FireWire, Windows only | Works: as the 5000A |
+| FLEX-3000 | FireWire, Windows only | Works, with its own ATU |
+| FLEX-6400, 6600, 8400 and 8600, and the M models | LAN, or the internet through SmartLink | Works: slices, the radio's own DSP, APD on the 8000s |
+| **Kenwood** | | |
+| TS-890S | USB or LAN | Works: CAT, its own scope, audio |
+| TS-990S | USB or LAN | Works: main and sub, its own scope, audio |
+| **Icom** | | |
+| IC-7300 | USB | Works: CI-V, its own scope, audio |
+| IC-7300MK2, IC-7610, IC-7760 | USB or LAN | Works: the same over either link |
+| **Yaesu** | | |
+| FTDX10, FTDX101D, FTDX101MP, FTDX3000 | USB | Works: CAT and audio, with an SDR receiver as the panadapter |
+| **Expert Electronics** | | |
+| SunSDR2 DX | LAN | Works: both receivers, HF, 6 m and 2 m. Firmware up to 88.8 |
+| SunSDR2 PRO | LAN | Works: both receivers, 20 W. Firmware up to 88.8 |
+| **ELAD** | | |
+| FDM-DUO | USB | Works: CAT, its bandscope, audio |
+| FDM-DUOr | USB | Works, receive only |
+| **Receivers** | | |
+| RTL-SDR dongles | USB | Works |
+| Airspy R2, Mini | USB | Works |
+| Airspy HF+, HF+ Discovery | USB | Works |
+| SDRplay RSP1, 1A, 1B, 2, duo, dx | USB, SDRplay's API | Works |
+| RX888 MkII | USB 3, Windows only | Works: 10 kHz to 30 MHz |
+| **Simulator** | none | Works: a band of made-up stations for trying the panel |
 
-The **ELAD TMate2** works with any of them. Open **Settings**,
-**Connections**, **TMate2**, press **ON** and plug it in. The big knob
-tunes, E1 and E2 set the volume and the filter width, and the F keys mute,
-change the band and the mode, and work SPLIT.
+**Not supported yet:** the SunSDR2 on firmware 97 or later, which comes with
+ExpertSDR3 2.0, so stay on 88.8, and the EU1SW Brick 3.
 
-The ELAD FDM-DUOr and the EU1SW Brick 2 follow their makers' published
-information but have not yet been tried on a real radio, and neither has
-the ELAD TMate2. The FDM-DUO is now in use on a user's radio, and 1.2.2 has
-the fixes that came from it.
+Some of them do more:
+
+- **FLEX-5000A:** its MIC, LINE IN and BAL LINE IN to transmit from, the ATU
+  from the panel, and its transmit carrier null. With its RX2 board it has
+  diversity and RX3, and without it a second receiver in RX1's span.
+- **FLEX-6000 and 8000:** the radio's own settings and receive-only inputs,
+  slices on any panadapter, TX FOLLOWS RX to transmit on the receiver you
+  select, and REMOTE ON and REBOOT.
+- **Kenwood and Yaesu:** one of your SDR receivers can be the panadapter, on
+  the antenna, or on the IF OUT of an FTDX101 or FTDX3000.
+- **Any radio:** tune with an ELAD TMate2 or an Icom RC-28. Set them up in
+  **Settings**, **Connections**, **Keyboard and controllers**.
 
 ## The same panel on every radio
 
@@ -281,7 +296,7 @@ the radio's own filters, its scope and its keys.*
 TS-990S, or a Yaesu FTDX101, FTDX10 or FTDX3000. Connect the SDR to the
 radio's ANT OUT or IF OUT, and to the computer by USB. SDR Workbench shows
 the SDR's wider view as the bandscope, tuned along with the radio over CAT.
-Choose the SDR in Settings, Radio, Panadapter. The user guide says which
+Choose the SDR in Settings, Radio, Your radio. The user guide says which
 jack to use on each radio.*
 
 ## A closer look
@@ -300,6 +315,12 @@ Receiver and Listen take what you hear through them too.*
 *The Audio Analyser shows what you receive, or your own transmit audio, with
 four holds to compare before and after, and levels, loudness and distortion.*
 
+![SSTV](docs/images/sstv.png)
+
+*SSTV sends and receives pictures on every radio. A picture starts by itself,
+fills in line by line and is saved, and CQ, REPLY and 73 put the words on the
+one you send.*
+
 ![Settings](docs/images/settings.png)
 
 *All the settings are in one window, twenty pages with what belongs together
@@ -309,11 +330,47 @@ on each. Type a word in Find a setting and it takes you straight there.*
 
 *Put any picture you like behind the bandscope.*
 
-There is much more: Light Mode for every window, the bandscope and waterfall drawn by your graphics card, a meter that pops out to any size with two cross-needle faces, paddles in a FLEX-5000A's or FLEX-3000's KEY jack, a GRAPHIC EQ in the EQ RACK, EXTERNAL SPEAKER and PC SPEAKERS to choose the radio's own speaker, the computer's or both, Settings, Sound showing where your audio goes, with what you hear on up to four more devices and one Interface choice for your ASIO driver, a screen recorder for the SDR Workbench window, Size for big screens, tooltips that wait as long as you like, a receive AGC, ANF and noise reduction of its own on every SDR, set for each receiver, NR5 beside NR3 and NR4 on every radio, a drag on the bandscope that tunes with CTUN off, bandscope looks and waterfall palettes of your own, a rotator on the map, with a GS-232B controller straight on your network, EXTENDED TX outside the amateur bands where your licence allows it, BANDWIDTH presets you set yourself, a receive and a transmit filter of your own on RX VAR and TX VAR, the transmit filter on the bandscope, AUTO LEVEL to keep the noise floor in view as you change band, a Zoom in each receiver's own window, power calibration for your own radio, a Diversity window with a scope of the second antenna's gain and phase, a voice keyer with its messages on the panel, a big clock, an S meter on each receiver's frequency, the TelePost LP-100A, LP-500 and LP-700 wattmeters on the panel, 4O3A's Power Genius XL and Tuner Genius XL over your network, the Icom RC-28 to tune any radio, a bandscope on the Kenwoods and Icoms that stays sharp as you zoom in, a ten band MULTIBAND in the EQ RACK, VST HOST and EQ RACK profiles that keep their devices, a WWV key for the time stations, a logbook, a DX cluster with alerts, CW, RTTY and PSK
-decoding, FreeDV, an Interpreter that translates your voice and the stations you hear,
-recording and playback, KiwiSDR and UberSDR receivers
-tuned along with your radio, CAT and TCI for your other programs, and
-operating from away from home through a Raspberry Pi.
+There is much more:
+
+- **Receiving:** an AGC, ANF and noise reduction of its own on every SDR, set
+  for each receiver, NR3, NR4 and NR5 on every radio, a volume bar for each
+  receiver, BANDWIDTH presets you set yourself, filters of your own on RX VAR
+  and TX VAR, PRE kept for each band on a FLEX-5000A or 3000, a Diversity
+  window with a scope of the second antenna's gain and phase, a WWV key for
+  the time stations, and KiwiSDR and UberSDR receivers tuned along with your
+  radio.
+- **Transmitting:** a voice keyer with its messages on the panel, paddles in a
+  FLEX-5000A's or FLEX-3000's KEY jack, power calibration for your own radio,
+  PWR LIMIT, PureSignal on a G2 you work from afar, with RX BYPASS ON TX to
+  choose its sample, and EXTENDED TX outside the amateur bands where your
+  licence allows it.
+- **Modes:** SSTV, CW, RTTY and PSK decoding and sending, your callsign on the
+  waterfall, FreeDV with RADEV1 and RADEV2 from MOX, your radio's own PTT or a
+  footswitch, a FreeDV Reporter window that filters, asks stations to QSY and
+  keeps your messages, and an Interpreter that translates your voice and the
+  stations you hear.
+- **The bandscope:** drawn by your graphics card, with looks and waterfall
+  palettes of your own, AUTO LEVEL to keep the noise floor in view as you
+  change band, the transmit filter shown on it, a drag that tunes with CTUN
+  off and moves only the view with it on, a Zoom in each receiver's own
+  window, and a view that stays sharp as you zoom in on the Kenwoods and
+  Icoms.
+- **Sound:** EXTERNAL SPEAKER and PC SPEAKERS on every radio, PHONES with a
+  volume of its own, what you hear on up to four more devices, one Interface
+  choice for your ASIO driver, Settings, Sound showing where your audio goes,
+  a GRAPHIC EQ and a ten band MULTIBAND in the EQ RACK, and VST HOST and EQ
+  RACK profiles that keep their devices.
+- **The panel:** Light Mode for every window, Size for big screens, a meter
+  that pops out to any size with two cross-needle faces, an S meter on each
+  receiver's frequency, a big clock, and tooltips that wait as long as you
+  like.
+- **Your station:** a logbook, a DX cluster with alerts, a rotator on the map,
+  with a GS-232B controller straight on your network, the TelePost LP-100A,
+  LP-500 and LP-700 wattmeters, and 4O3A's Power Genius XL and Tuner Genius
+  XL.
+- **And:** recording and playback, a screen recorder for SDR Workbench's
+  windows, CAT and TCI for your other programs, and operating from away from
+  home through a Raspberry Pi.
 
 ## Download
 
@@ -385,10 +442,12 @@ figures. The guide's chapter 26 explains each one step by step.
 - **FLEX-5000A:** SDR Workbench reads the radio's own calibration from its
   memory every time it starts. Only its frequency is kept outside the
   radio, so set it once with CALIBRATE ON CARRIER. Its transmit carrier
-  null can be done again in Settings, Radio, Calibration.
+  null can be done again in Settings, Radio, Your radio.
 - **ANAN G2:** starts from power and frequency figures measured on a real
   G2, so it is close straight away. Measure your own to make it exact.
-- **Other ANANs:** start with a cautious power curve, so the PWR slider gives
+- **Other ANANs:** start from the usual drive for their model, so the PWR
+  slider gives close to what it says. Measure yours to make it exact.
+- **SunSDR2:** starts with a cautious power curve, so the PWR slider gives
   less than it says until you measure yours.
 - **Hermes Lite 2:** its power works in its own fixed steps, so there is no
   power curve to measure.
@@ -397,19 +456,20 @@ figures. The guide's chapter 26 explains each one step by step.
 and a wattmeter; never do it into an antenna.
 
 1. With the radio running, open **Settings**, then **Transmitting**, then
-   **PA gain**, and press **CALIBRATE**.
+   **Power and protection**, and press **CALIBRATE**.
 2. Pick the band, set **Most** to the highest power you are happy with, and
    light **DUMMY LOAD**. Nothing transmits until you do. Set Most to your
    radio's full power, 100 W on a G2, and full PWR gives exactly that.
 3. Press **KEY**. A steady carrier goes out for four seconds. Read your
-   wattmeter, type the reading in and press **ADD**.
+   wattmeter, type the reading in and press **ADD**. If it shows the same as
+   SDR Workbench, press **USE** instead.
 4. Repeat for the next step. The last steps aim at Most itself, and the
    band is done when your wattmeter shows it, after five or six carriers.
    Press **SAVE**, and the PWR and TUNE sliders use the new figures at once.
 
 The first carrier is always low, and no step that would go over your Most
-is keyed. The S meter, the frequency and the watt meter are set on the
-**Calibration** and **Watt meter** pages in Settings.
+is keyed. The S meter and the frequency are set in **Settings**, **Radio**,
+**Your radio**, and the watt meter is on the same page as **CALIBRATE**.
 
 ## SPE Expert amplifiers
 
@@ -419,7 +479,7 @@ its RS-232 port with the cable SPE's manual shows: operate and standby,
 tune, the power level, antenna and input, its output, SWR, temperature and
 band, and its warnings and alarms. It can stop transmitting the moment the
 amplifier raises an alarm, and keep the amplifier on your band. Set it up in
-**Settings**, then **Connections**, then **Amplifier**.
+**Settings**, then **Connections**, then **Amplifiers and meters**.
 
 The AMP group shows the amplifier's own screen, just as the amplifier
 shows it, in SPE's colours, with its lamps under it, menus and all. Click
@@ -428,7 +488,7 @@ laid out like the model that is answering, so you can work it as you would
 at the amplifier. SDR Workbench knows the model from its answers, so there
 is nothing to choose.
 
-<img src="docs/images/amp-panel.png" alt="The AMP group with the amplifier's own screen" height="170"> <img src="docs/images/amp-settings.png" alt="Settings, Connections, Amplifier" height="170">
+<img src="docs/images/amp-panel.png" alt="The AMP group with the amplifier's own screen" height="170"> <img src="docs/images/amp-settings.png" alt="The amplifier in Settings" height="170">
 
 The AMP group and its settings, with the screen recorded from a real
 Expert 1.3K-FA in standby on 40 m.
@@ -440,7 +500,7 @@ either side of its screen.
 
 A user's 1.5K-FA Taurus has worked with it on its USB port, its output, SWR,
 volts, current and temperature read while transmitting at over 1000 W. If
-yours doesn't answer as it should, the Amplifier page says why, and the
+yours doesn't answer as it should, the Amplifiers and meters page says why, and the
 guide's chapter 27 explains how to save a log for an Issue. The 1K-FA isn't
 supported yet.
 

@@ -30,10 +30,19 @@ out to fit your screen, from a laptop to a wide monitor, Size makes all of
 it larger on a big screen, and you can move any group of controls with
 Ctrl+E.
 
-Everything runs on your own computer. There is no account to make and
-nothing to sign in to.
+SDR Workbench runs on your own computer, and Network Chat reaches the other
+stations through the server at [radioworkbench.com](https://radioworkbench.com).
+There is no account to make and nothing to sign in to.
 
 ## What's new
+
+**1.9.7** adds Network Chat, so you can talk to other SDR Workbench stations
+over the internet the way you do on the air. Press NET CHAT, find them by
+callsign on the bandscope and give them a call, in SSB, CW, AM or FM, with
+the audio you have on your radio. ECHO plays you back to yourself, PRIVATE
+makes a channel for just a few of you, and you can send CW with your own key
+in your computer's microphone socket. Strong FM stations are received without
+distortion.
 
 **1.9.6** adds SSTV, so you can send and receive pictures on every radio, in
 36 modes. Callsign on the Waterfall sends your callsign in letters that show
@@ -56,19 +65,49 @@ where you left it. On a FLEX 6000 or 8000 you can drag any slice's filter.
 FreeDV works properly from the radio's own PTT, and CW Weight on a
 FLEX-3000 or 5000A leaves the speed alone.
 
-**1.9.4** adds PHONES beside MUTE, which swaps your speakers for your
-headphones on every radio, each at its own volume. PWR LIMIT keeps PWR and
-TUNE under a figure you set. PureSignal finds an amplifier's delay by
-itself and corrects more smoothly. The VST HOST can send its sound through
-another program with a VAC, your other programs can start with SDR
-Workbench, and the audio recorder has PAUSE. The FLEX-3000 sends voice and
-CW at the right speed and has its tuner's settings, CW from paddles is
-even, the SunSDR2 DX transmits on 2 m, and FreeDV stays clear of your voice
-processing.
-
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
 window downloads a new version but never starts its installer.
+
+## Network Chat
+
+![Network Chat with other stations on](docs/images/network-chat.png)
+
+*Network Chat, with the list of who is on beside it. The callsigns and voices
+here are made up.*
+
+Network Chat is a band that runs over the internet, between SDR Workbench
+stations. It looks and works like the radio, so there is nothing new to
+learn, and no antenna or band conditions to think about.
+
+1. Press **NET CHAT** in the top row. Your radio is let go while you are on,
+   so nothing you do transmits on the air.
+2. Click a callsign on the bandscope to tune to that station, or press
+   **WHO'S ON** and double-click it in the list.
+3. Press **MOX** and call. USB, LSB, CW, AM and FM all work, with your
+   filters, RX2 to RX4 and SPLIT.
+4. Press **NET CHAT** again and your radio comes back as you left it.
+
+**What it's good for**
+
+- **Setting up your audio.** Your voice goes through the same EQ RACK, VST
+  HOST and TX profile as it does on your radio, and arrives exactly as wide
+  as your transmit filter sends it. Get it right with a friend listening,
+  then take it on the air.
+- **Hearing yourself.** Tune to **ECHO** on 14.340 and talk for up to ten
+  seconds. When you stop, you hear what the others would hear. Nobody else
+  hears it, and it is not kept.
+- **A chat among friends.** Choose stations in WHO'S ON and press
+  **PRIVATE**. Only the stations in the channel hear each other.
+- **CW with your own key.** Plug a straight key or paddles into your
+  computer's microphone socket, with no interface, and press **CW KEY** in
+  WHO'S ON to set it up. A serial key adapter, the Ctrl keys and typed text
+  work too.
+- **When the bands are dead,** or you are away from your antenna.
+
+You are on with the callsign your SDR Workbench is registered to. A contact
+you log there is marked as an internet one, and stays out of your DXCC count.
+Everyone needs 1.9.7 or later, on Windows, Mac or Linux.
 
 ## PureSignal on the FLEX-5000A
 
@@ -306,9 +345,10 @@ jack to use on each radio.*
 *The VST HOST runs your audio interface through your VST 3 plugins and out
 to your radios, in a row or side by side, with every delay lined up. Here a
 microphone goes through five plugins, one after another, at 96 kHz. EXPORT
-saves a chain with every plugin's settings, to IMPORT on another computer.
-Its Transmitter output sends the plugins straight to your radio, and
-Receiver and Listen take what you hear through them too.*
+saves a chain with every plugin's settings, to IMPORT on another computer,
+and a VAC takes the sound through another program and back. Its Transmitter
+output sends the plugins straight to your radio, and Receiver and Listen
+take what you hear through them too.*
 
 ![The Audio Analyser](docs/images/audio-analyser.png)
 
@@ -369,8 +409,8 @@ There is much more:
   LP-500 and LP-700 wattmeters, and 4O3A's Power Genius XL and Tuner Genius
   XL.
 - **And:** recording and playback, a screen recorder for SDR Workbench's
-  windows, CAT and TCI for your other programs, and operating from away from
-  home through a Raspberry Pi.
+  windows, CAT and TCI for your other programs, which can start with SDR
+  Workbench, and operating from away from home through a Raspberry Pi.
 
 ## Download
 

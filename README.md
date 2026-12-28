@@ -36,6 +36,16 @@ There is no account to make and nothing to sign in to.
 
 ## What's new
 
+**1.9.8** makes receive audio easier on the ear, and a click on the bandscope
+lands on the station. AUTO AGC-T follows the band noise and holds it down
+between words on every band. It comes on the first time you start 1.9.8, and
+stays off if you turn it off. GAIN is remembered for each band when you set it
+yourself, and turning AF up no longer clips the sound. An ANAN or a Hermes
+Lite 2 shows ADC OVERLOAD while signals are too strong for it. Click a voice
+and you land on the station's own frequency, or click a CW signal and you land
+right on it. PureSignal now corrects on the Hermes Lite 2, on its own or with
+an external amplifier and a coupler.
+
 **1.9.7** adds Network Chat, so you can talk to other SDR Workbench stations
 over the internet the way you do on the air. Press NET CHAT, find them by
 callsign on the bandscope and give them a call, in SSB, CW, AM or FM, with
@@ -53,17 +63,6 @@ with up to four open side by side, and the screen recorder can take all of
 SDR Workbench's windows or just one. The paddles on a FLEX-3000 or 5000A key
 cleanly, you can drag right across the band again on a FLEX-3000, and the
 Interpreter's translation goes out at full level.
-
-**1.9.5** adds the Interpreter, so you can talk with stations in another
-language. You speak your own and your voice goes out in theirs, and you hear
-them in yours, on every radio and through FreeDV. Google does the
-translating, or your own PC does, with no key and nothing you say leaving
-it. Settings has twenty pages where there were 47, with more to set on each
-and a picture of what it does. Your recorded calls are keys on the panel,
-Ctrl+Z takes back a change while you arrange it, and every window opens
-where you left it. On a FLEX 6000 or 8000 you can drag any slice's filter.
-FreeDV works properly from the radio's own PTT, and CW Weight on a
-FLEX-3000 or 5000A leaves the speed alone.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -400,8 +399,9 @@ There is much more:
   choice for your ASIO driver, Settings, Sound showing where your audio goes,
   a GRAPHIC EQ and a ten band MULTIBAND in the EQ RACK, and VST HOST and EQ
   RACK profiles that keep their devices.
-- **The panel:** Light Mode for every window, Size for big screens, a meter
-  that pops out to any size with two cross-needle faces, an S meter on each
+- **The panel:** Light Mode for every window, Size for big screens, Ctrl+Z to
+  take back a change while you arrange it, windows that open where you left
+  them, a meter that pops out to any size with two cross-needle faces, an S meter on each
   receiver's frequency, a big clock, and tooltips that wait as long as you
   like.
 - **Your station:** a logbook, a DX cluster with alerts, a rotator on the map,

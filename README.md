@@ -36,6 +36,15 @@ There is no account to make and nothing to sign in to.
 
 ## What's new
 
+**1.9.9** makes the notches you draw work on a FLEX 6000 or 8000, in the radio
+itself. OPEN MIC on Network Chat lets you just talk, with no MOX, and more
+than one of you can talk at once. Each of your radios comes back as you left
+it, with a setup of its own for a second one of the same model. SPLIT can open
+RX2 on your transmit frequency for you. An amplifier on a Hermes Lite 2's IO
+board follows your band, a controller can zoom the bandscope, and an LP-100A
+can be read over UDP. The Xiegu G7250 and the FLEX-6300 join the list, and
+transmit always ends when you let go, even on a busy computer.
+
 **1.9.8** makes receive audio easier on the ear, and a click on the bandscope
 lands on the station. AUTO AGC-T follows the band noise and holds it down
 between words on every band. It comes on the first time you start 1.9.8, and
@@ -53,16 +62,6 @@ the audio you have on your radio. ECHO plays you back to yourself, PRIVATE
 makes a channel for just a few of you, and you can send CW with your own key
 in your computer's microphone socket. Strong FM stations are received without
 distortion.
-
-**1.9.6** adds SSTV, so you can send and receive pictures on every radio, in
-36 modes. Callsign on the Waterfall sends your callsign in letters that show
-on everyone's waterfall. The ANAN 10, 100, 100D and 200D have PureSignal on
-Protocol 1 too, and the 100D and 200D have diversity there. Each receiver has
-its own volume bar on the panel, the Audio Analyser listens to any receiver,
-with up to four open side by side, and the screen recorder can take all of
-SDR Workbench's windows or just one. The paddles on a FLEX-3000 or 5000A key
-cleanly, you can drag right across the band again on a FLEX-3000, and the
-Interpreter's translation goes out at full level.
 
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
@@ -83,8 +82,8 @@ learn, and no antenna or band conditions to think about.
    so nothing you do transmits on the air.
 2. Click a callsign on the bandscope to tune to that station, or press
    **WHO'S ON** and double-click it in the list.
-3. Press **MOX** and call. USB, LSB, CW, AM and FM all work, with your
-   filters, RX2 to RX4 and SPLIT.
+3. Press **MOX** and call, or light **OPEN MIC** and just talk. USB, LSB, CW,
+   AM and FM all work, with your filters, RX2 to RX4 and SPLIT.
 4. Press **NET CHAT** again and your radio comes back as you left it.
 
 **What it's good for**
@@ -97,7 +96,8 @@ learn, and no antenna or band conditions to think about.
   seconds. When you stop, you hear what the others would hear. Nobody else
   hears it, and it is not kept.
 - **A chat among friends.** Choose stations in WHO'S ON and press
-  **PRIVATE**. Only the stations in the channel hear each other.
+  **PRIVATE**. Only the stations in the channel hear each other. With
+  **OPEN MIC** lit, you can all talk as you would in a room.
 - **CW with your own key.** Plug a straight key or paddles into your
   computer's microphone socket, with no interface, and press **CW KEY** in
   WHO'S ON to set it up. A serial key adapter, the Ctrl keys and typed text
@@ -271,13 +271,15 @@ transmitting.*
 | FLEX-5000A | FireWire, Windows only | Works: RX2, diversity, PureSignal, the ATU |
 | FLEX-5000C | FireWire, Windows only | Works: as the 5000A |
 | FLEX-3000 | FireWire, Windows only | Works, with its own ATU |
-| FLEX-6400, 6600, 8400 and 8600, and the M models | LAN, or the internet through SmartLink | Works: slices, the radio's own DSP, APD on the 8000s |
+| FLEX-6300, 6400, 6600, 8400 and 8600, and the M models | LAN, or the internet through SmartLink | Works: slices, the radio's own DSP, APD on the 8000s |
 | **Kenwood** | | |
 | TS-890S | USB or LAN | Works: CAT, its own scope, audio |
 | TS-990S | USB or LAN | Works: main and sub, its own scope, audio |
 | **Icom** | | |
 | IC-7300 | USB | Works: CI-V, its own scope, audio |
 | IC-7300MK2, IC-7610, IC-7760 | USB or LAN | Works: the same over either link |
+| **Xiegu** | | |
+| G7250 | USB or LAN | New in 1.9.9: CI-V, audio, and its own scope over the LAN. Firmware 1.0.1 or later |
 | **Yaesu** | | |
 | FTDX10, FTDX101D, FTDX101MP, FTDX3000 | USB | Works: CAT and audio, with an SDR receiver as the panadapter |
 | **Expert Electronics** | | |
@@ -303,8 +305,9 @@ Some of them do more:
   from the panel, and its transmit carrier null. With its RX2 board it has
   diversity and RX3, and without it a second receiver in RX1's span.
 - **FLEX-6000 and 8000:** the radio's own settings and receive-only inputs,
-  slices on any panadapter, TX FOLLOWS RX to transmit on the receiver you
-  select, and REMOTE ON and REBOOT.
+  slices on any panadapter, notches in the radio, TX FOLLOWS RX to transmit
+  on the receiver you select, and REMOTE ON and REBOOT.
+- **Hermes Lite 2:** an amplifier on its IO board follows your band.
 - **Kenwood and Yaesu:** one of your SDR receivers can be the panadapter, on
   the antenna, or on the IF OUT of an FTDX101 or FTDX3000.
 - **Any radio:** tune with an ELAD TMate2 or an Icom RC-28. Set them up in
@@ -573,7 +576,7 @@ responsible for your station: for how it is set up, and for operating it
 within your licence and the regulations that apply to you.
 
 SDR Workbench is not made by or endorsed by Apache Labs, FlexRadio,
-JVCKENWOOD, ELAD, Icom, Expert Electronics or Yaesu. ANAN is a trademark of Apache Labs. TS-890S, TS-990S and
+JVCKENWOOD, ELAD, Icom, Expert Electronics, Xiegu or Yaesu. ANAN is a trademark of Apache Labs. TS-890S, TS-990S and
 KENWOOD are trademarks of JVCKENWOOD.
 
 ## Problems and suggestions

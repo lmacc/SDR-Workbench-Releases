@@ -36,6 +36,15 @@ There is no account to make and nothing to sign in to.
 
 ## What's new
 
+**2.0** adds a window made for listening. Press **LISTEN** and any receiver you
+have names the stations it hears, reads ships, aircraft, weather and amateur
+signals beside the bandscope, and puts them on a map. It plays DAB+ and DRM,
+keeps the last minutes so you can go back to what you missed, and records by
+itself. A new BAND key shows the whole band in one click, and you can tune by
+dragging a receiver's line. The HackRF, receivers shared on your network and
+the RTL-SDR Blog V4 on shortwave join in, and there is a round of fixes for
+the FLEX, Kenwood, SunSDR2, ELAD and Brick 2.
+
 **1.9.9** makes the notches you draw work on a FLEX 6000 or 8000, in the radio
 itself. OPEN MIC on Network Chat lets you just talk, with no MOX, and more
 than one of you can talk at once. Each of your radios comes back as you left
@@ -55,17 +64,32 @@ and you land on the station's own frequency, or click a CW signal and you land
 right on it. PureSignal now corrects on the Hermes Lite 2, on its own or with
 an external amplifier and a coupler.
 
-**1.9.7** adds Network Chat, so you can talk to other SDR Workbench stations
-over the internet the way you do on the air. Press NET CHAT, find them by
-callsign on the bandscope and give them a call, in SSB, CW, AM or FM, with
-the audio you have on your radio. ECHO plays you back to yourself, PRIVATE
-makes a channel for just a few of you, and you can send CW with your own key
-in your computer's microphone socket. Strong FM stations are received without
-distortion.
-
 From 1.2.1 on, SDR Workbench offers each new version to you itself. **If
 you have 1.1.0 or 1.2.0, please install the latest by hand.** Their update
 window downloads a new version but never starts its installer.
+
+## The listener's window
+
+Press **LISTEN** in the top row and the main window is laid out for listening,
+on any receiver or radio in your list. SDR Workbench doesn't transmit while it
+is lit. Press it again and your front panel is back as you left it.
+
+- **Six layouts:** broadcast, utility, medium wave, amateur, traffic and the
+  whole range. Each receiver opens in the one you left it in.
+- **Who is on the air:** the station you hear by name, the other frequencies
+  it is on, and what you should hear best at this hour.
+- **Decoders, several at once:** ships, aircraft, weather, amateur modes, time
+  stations and more, on every channel in the span wherever your dial is.
+- **A map** of the ships, aircraft and weather balloons that give their places.
+- **IDENTIFY** measures a signal and tells you what it could be.
+- **DAB+ and DRM** stations, with their names, text and pictures.
+- **The last minutes** are kept, so you can go back to what you just missed.
+- **Recording:** a file for each transmission, the top of each hour, or by a
+  schedule. **WATCHING** tells you when something you want comes on.
+
+You don't need an expensive receiver. An **RTL-SDR Blog V4** USB dongle covers
+500 kHz to 1.766 GHz, so one small receiver takes you from medium wave and
+shortwave to aircraft, ships and digital radio.
 
 ## Network Chat
 
@@ -265,7 +289,7 @@ transmitting.*
 | ANAN-100D, ANAN-200D | LAN, Protocol 2 or Protocol 1 | Works: two ADCs, PureSignal, diversity |
 | **openHPSDR** | | |
 | Hermes Lite 2 | LAN, Protocol 1 | Works: four receivers, 5 W |
-| EU1SW Brick 2 | LAN, Protocol 2 or Protocol 1 | Works: PureSignal and the second receiver |
+| EU1SW Brick 2 | LAN, Protocol 2 or Protocol 1 | Works: the second receiver, and PureSignal on Protocol 2 |
 | Metis, Mercury and Penelope boards | LAN, Protocol 1 | Works |
 | **FlexRadio** | | |
 | FLEX-5000A | FireWire, Windows only | Works: RX2, diversity, PureSignal, the ATU |
@@ -289,11 +313,14 @@ transmitting.*
 | FDM-DUO | USB | Works: CAT, its bandscope, audio |
 | FDM-DUOr | USB | Works, receive only |
 | **Receivers** | | |
-| RTL-SDR dongles | USB | Works |
+| RTL-SDR dongles, the Blog V4 and V4L among them | USB | Works: 500 kHz to 1.766 GHz |
 | Airspy R2, Mini | USB | Works |
 | Airspy HF+, HF+ Discovery | USB | Works |
 | SDRplay RSP1, 1A, 1B, 2, duo, dx | USB, SDRplay's API | Works |
 | RX888 MkII | USB 3, Windows only | Works: 10 kHz to 30 MHz |
+| HackRF One, HackRF Pro | USB | New in 2.0: receive only, up to 6 GHz, from 1 MHz on the One and 100 kHz on the Pro |
+| A receiver shared by rtl_tcp or SpyServer | LAN | New in 2.0 |
+| A sound card with an aerial on its input | the PC's own | New in 2.0: 0 to 24 kHz, some cards to 96 kHz |
 | **Simulator** | none | Works: a band of made-up stations for trying the panel |
 
 **Not supported yet:** the SunSDR2 on firmware 97 or later, which comes with

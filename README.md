@@ -36,6 +36,14 @@ There is no account to make and nothing to sign in to.
 
 ## What's new
 
+**2.1** brings VOX to the FLEX 6000 and 8000, with your computer's microphone
+or the radio's own inputs. NORA V2 and PACE V1 are two more digital voice modes
+in the FREEDV window, and a QSL card can go by email from your own account. You
+choose how long DX spots stay on the bandscope. The S meter on an ANAN reads
+the same whatever ATT is set to, and ANT1 and ANT2 on the SunSDR2 choose the
+transmit antenna too. Clicking a station always tunes a FLEX 6000 or 8000, and
+the TS-890S's bandscope lines up with the dial over the network.
+
 **2.0** adds a window made for listening. Press **LISTEN** and any receiver you
 have names the stations it hears, reads ships, aircraft, weather and amateur
 signals beside the bandscope, and puts them on a map. It plays DAB+ and DRM,
@@ -303,7 +311,7 @@ transmitting.*
 | IC-7300 | USB | Works: CI-V, its own scope, audio |
 | IC-7300MK2, IC-7610, IC-7760 | USB or LAN | Works: the same over either link |
 | **Xiegu** | | |
-| G7250 | USB or LAN | New in 1.9.9: CI-V, audio, and its own scope over the LAN. Firmware 1.0.1 or later |
+| G7250 | USB or LAN | Works: CI-V, audio, and its own scope over the LAN. Firmware 1.0.1 or later |
 | **Yaesu** | | |
 | FTDX10, FTDX101D, FTDX101MP, FTDX3000 | USB | Works: CAT and audio, with an SDR receiver as the panadapter |
 | **Expert Electronics** | | |
@@ -414,10 +422,10 @@ There is much more:
   choose its sample, and EXTENDED TX outside the amateur bands where your
   licence allows it.
 - **Modes:** SSTV, CW, RTTY and PSK decoding and sending, your callsign on the
-  waterfall, FreeDV with RADEV1 and RADEV2 from MOX, your radio's own PTT or a
-  footswitch, a FreeDV Reporter window that filters, asks stations to QSY and
-  keeps your messages, and an Interpreter that translates your voice and the
-  stations you hear.
+  waterfall, FreeDV with RADEV1 and RADEV2, and NORA V2 and PACE V1 beside
+  them, from MOX, your radio's own PTT or a footswitch, a FreeDV Reporter
+  window that filters, asks stations to QSY and keeps your messages, and an
+  Interpreter that translates your voice and the stations you hear.
 - **The bandscope:** drawn by your graphics card, with looks and waterfall
   palettes of your own, AUTO LEVEL to keep the noise floor in view as you
   change band, the transmit filter shown on it, a drag that tunes with CTUN
@@ -434,10 +442,10 @@ There is much more:
   them, a meter that pops out to any size with two cross-needle faces, an S meter on each
   receiver's frequency, a big clock, and tooltips that wait as long as you
   like.
-- **Your station:** a logbook, a DX cluster with alerts, a rotator on the map,
-  with a GS-232B controller straight on your network, the TelePost LP-100A,
-  LP-500 and LP-700 wattmeters, and 4O3A's Power Genius XL and Tuner Genius
-  XL.
+- **Your station:** a logbook, QSL cards by email, a DX cluster with alerts, a
+  rotator on the map, with a GS-232B controller straight on your network, the
+  TelePost LP-100A, LP-500 and LP-700 wattmeters, and 4O3A's Power Genius XL
+  and Tuner Genius XL.
 - **And:** recording and playback, a screen recorder for SDR Workbench's
   windows, CAT and TCI for your other programs, which can start with SDR
   Workbench, and operating from away from home through a Raspberry Pi.
